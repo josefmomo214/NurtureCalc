@@ -14,19 +14,20 @@ export interface ConditionPage {
   faqs: { q: string; a: string }[];
   relatedSlugs: string[];
   breadcrumbLabel: string;
+  customHowToUseHeading?: string;
 }
 
 export const conditionPages: ConditionPage[] = [
   {
     slug: "safe-weight-loss-c-section",
     calculatorUrl: "/safe-weight-loss/",
-    calculatorName: "Safe Postpartum Weight Loss Calculator",
-    metaTitle: "Safe Weight Loss After C-Section | Postpartum Rate Calculator",
+    calculatorName: "Safe Postpartum Weight Loss Guide",
+    metaTitle: "Safe Weight Loss After C-Section | Postpartum Recovery Guide",
     metaDescription:
-      "Find your safe weekly weight loss rate after a c-section. Accounts for surgical recovery, breastfeeding status, and weeks postpartum. Free, no sign-up.",
+      "Read about safe weight loss after a c-section. Accounts for surgical recovery, breastfeeding status, and weeks postpartum. General information and guidance.",
     h1: "Safe Weight Loss After a C-Section",
     intro:
-      "Losing weight after a caesarean section requires a different timeline than after a vaginal birth. Your body is recovering from major abdominal surgery — the skin may close within weeks, but the internal fascial layers take 6–12 months to regain full strength. Aggressive calorie restriction during this window diverts resources away from tissue repair and can increase the risk of complications including wound breakdown and infection. This page explains what a safe rate looks like specifically after a c-section, and the calculator below will give you a personalised weekly target based on your exact stage and breastfeeding status.",
+      "Losing weight after a caesarean section requires a different timeline than after a vaginal birth. Your body is recovering from major abdominal surgery — the skin may close within weeks, but the internal fascial layers take 6–12 months to regain full strength. Aggressive calorie restriction during this window diverts resources away from tissue repair and can increase the risk of complications including wound breakdown and infection. This page explains what safe recovery looks like specifically after a c-section.",
     keyPoints: [
       {
         heading: "Wait until at least 8 weeks postpartum",
@@ -34,7 +35,7 @@ export const conditionPages: ConditionPage[] = [
       },
       {
         heading: "Breastfeeding changes the equation",
-        body: "If you are breastfeeding after a c-section, your body is simultaneously healing surgical wounds and producing milk. The safe rate of loss is 0.25–0.5 kg per week maximum — losing faster than this risks both milk supply and wound healing.",
+        body: "If you are breastfeeding after a c-section, your body is simultaneously healing surgical wounds and producing milk. Rapid weight loss risks both milk supply and wound healing.",
       },
       {
         heading: "C-section bloating is not fat",
@@ -46,11 +47,11 @@ export const conditionPages: ConditionPage[] = [
       },
     ],
     whenToUseCalculator:
-      "Use the calculator once you are at least 6 weeks postpartum and have been cleared at your postnatal check. Enter your current weight, your exact weeks postpartum, and your breastfeeding status to get a safe maximum weekly loss rate tailored to your stage.",
-    ctaHeading: "Find your safe rate after your c-section",
+      "Review our safe weight loss guides once you are at least 6 weeks postpartum and have been cleared at your postnatal check for information on surgical postpartum recovery.",
+    ctaHeading: "Read about safe weight loss after a c-section",
     ctaBody:
-      "Enter your current weight, weeks postpartum, and breastfeeding status. The calculator returns a personalised maximum weekly loss rate based on clinical guidelines for surgical postpartum recovery.",
-    ctaButton: "Open Safe Weight Loss Calculator →",
+      "Explore our comprehensive guide on safe postpartum recovery and weight considerations after a caesarean section.",
+    ctaButton: "Read weight-loss information →",
     faqs: [
       {
         q: "When can I start trying to lose weight after a c-section?",
@@ -75,13 +76,13 @@ export const conditionPages: ConditionPage[] = [
   {
     slug: "safe-weight-loss-twins",
     calculatorUrl: "/safe-weight-loss/",
-    calculatorName: "Safe Postpartum Weight Loss Calculator",
-    metaTitle: "Postpartum Weight Loss After Twins | Safe Rate Calculator",
+    calculatorName: "Safe Postpartum Weight Loss Guide",
+    metaTitle: "Postpartum Weight Loss After Twins | Safe Recovery Guide",
     metaDescription:
-      "Find a safe weekly weight loss rate after a twin pregnancy. Accounts for higher gestational weight gain, breastfeeding twins, and extended recovery needs.",
+      "Read about weight loss after a twin pregnancy. Accounts for higher gestational weight gain, breastfeeding twins, and extended recovery needs.",
     h1: "Postpartum Weight Loss After a Twin Pregnancy",
     intro:
-      "Twin pregnancies involve higher recommended gestational weight gain, greater physical strain on the body, and often a longer recovery period — particularly if the birth was via c-section, which is more common with multiples. If you are breastfeeding twins, your calorie needs are significantly higher than singleton nursing mothers. This combination means that the timeline and safe rate for postpartum weight loss after twins looks different from standard postpartum guidance, and generic calculators that do not account for your specific situation can give you misleading targets.",
+      "Twin pregnancies involve higher recommended gestational weight gain, greater physical strain on the body, and often a longer recovery period — particularly if the birth was via c-section, which is more common with multiples. If you are breastfeeding twins, your calorie needs are significantly higher than singleton nursing mothers. This combination means that the timeline and safe rate for postpartum weight loss after twins looks different from standard postpartum guidance, and generic estimates can be misleading.",
     keyPoints: [
       {
         heading: "Higher starting weight is expected and normal",
@@ -101,11 +102,11 @@ export const conditionPages: ConditionPage[] = [
       },
     ],
     whenToUseCalculator:
-      "Use the calculator from 8–12 weeks postpartum. If you are breastfeeding both babies, select the exclusive breastfeeding option — the calculator will add the appropriate nursing calorie buffer to protect your supply.",
-    ctaHeading: "Get a safe weight loss rate for your twin recovery",
+      "Explore our weight loss guides from 8–12 weeks postpartum for information on nursing calorie needs and twin recovery.",
+    ctaHeading: "Read about weight loss after a twin pregnancy",
     ctaBody:
-      "The calculator uses your current weight, weeks postpartum, and breastfeeding status to return a safe maximum weekly loss rate — personalised to where you are right now.",
-    ctaButton: "Open Safe Weight Loss Calculator →",
+      "Explore our comprehensive guides on twin recovery, higher gestational weight gain realities, and safe nursing nutrition.",
+    ctaButton: "Read weight-loss information →",
     faqs: [
       {
         q: "How long does it take to lose the baby weight after twins?",
@@ -130,11 +131,11 @@ export const conditionPages: ConditionPage[] = [
   {
     slug: "safe-weight-loss-formula-feeding",
     calculatorUrl: "/safe-weight-loss/",
-    calculatorName: "Safe Postpartum Weight Loss Calculator",
+    calculatorName: "Safe Postpartum Weight Loss Guide",
     metaTitle:
-      "Postpartum Weight Loss When Formula Feeding | Safe Rate Calculator",
+      "Postpartum Weight Loss When Formula Feeding | Recovery Guide",
     metaDescription:
-      "Find your safe weekly weight loss rate when formula feeding. Without breastfeeding demands, the timeline and targets differ. Free postpartum calculator.",
+      "Read about postpartum weight loss when formula feeding. Without breastfeeding demands, timelines and targets differ. General recovery guide.",
     h1: "Postpartum Weight Loss When Formula Feeding",
     intro:
       "If you are formula feeding, you do not have the breastfeeding calorie demands or prolactin-driven fat retention that affects nursing mothers — but your body still needs adequate nutrition to recover from childbirth. The absence of breastfeeding means a slightly faster safe rate of loss is possible after the initial recovery window, but it does not mean aggressive dieting is appropriate or safe in the early postpartum months.",
@@ -157,11 +158,11 @@ export const conditionPages: ConditionPage[] = [
       },
     ],
     whenToUseCalculator:
-      "Select 'Not breastfeeding' in the calculator. Enter your current weight and weeks postpartum to get a personalised safe maximum weekly rate. The calculator accounts for the different threshold that applies when you are not nursing.",
-    ctaHeading: "Find your personalised weight loss rate",
+      "Review our safe weight loss guides for information on non-breastfeeding postpartum recovery and realistic timelines.",
+    ctaHeading: "Read about postpartum weight loss when formula feeding",
     ctaBody:
-      "Select your feeding status, enter your current weight and weeks postpartum. The calculator returns a safe maximum weekly loss rate adjusted for non-breastfeeding recovery.",
-    ctaButton: "Open Safe Weight Loss Calculator →",
+      "Explore our guides on recovery timelines, hormonal shifts, and safe nutrition when formula feeding after birth.",
+    ctaButton: "Read weight-loss information →",
     faqs: [
       {
         q: "Is it easier to lose weight postpartum if you are not breastfeeding?",
@@ -578,50 +579,51 @@ export const conditionPages: ConditionPage[] = [
   {
     slug: "baby-weight-percentile-premature",
     calculatorUrl: "/baby-weight-percentile/",
-    calculatorName: "Baby Weight Percentile Calculator",
+    calculatorName: "Baby Weight Percentile Information",
     metaTitle:
-      "Baby Weight Percentile for Premature Babies | Corrected Age Calculator Guide",
+      "Premature Baby Growth & Corrected Age Information | NurtureCalc",
     metaDescription:
-      "Premature babies must be plotted using corrected age, not actual age. Learn how to use the baby weight percentile calculator correctly for your premature baby.",
-    h1: "Baby Weight Percentiles for Premature Babies",
+      "Learn how corrected age is used to evaluate premature baby growth and when to consult your neonatal team. (NurtureCalc calculator temporarily unavailable).",
+    h1: "Premature Baby Growth and Corrected Age",
     intro:
-      "Using a standard baby weight percentile calculator with your premature baby's actual age will produce results that look alarming but are meaningless — a baby born 8 weeks early will appear to be significantly underweight when compared to full-term babies of the same actual age, when in reality they may be growing perfectly for their developmental stage. Understanding corrected age and how to apply it to growth charts is essential for accurately interpreting your premature baby's growth and avoiding unnecessary anxiety.",
+      "Evaluating growth in premature babies requires adjusting for gestational age at birth using corrected age, rather than actual age, to avoid misinterpreting normal premature development as faltering growth. Note: NurtureCalc's baby-weight calculator is temporarily unavailable while its reference data and calculations are verified. This guide provides general informational background and encourages consultation with your paediatrician or neonatal follow-up team. Reference standards and guidance can be reviewed directly via the [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards/standards/weight-for-age).",
     keyPoints: [
       {
-        heading: "Always use corrected age, not actual age",
-        body: "Corrected age is calculated by subtracting the number of weeks premature from your baby's actual age. A baby born 10 weeks early who is now 6 months old has a corrected age of approximately 3.5 months. This is the age to use when plotting on growth charts.",
+        heading: "Corrected age accounts for prematurity",
+        body: "Corrected age is calculated by subtracting the number of weeks premature from your baby's actual age. A baby born 10 weeks early who is now 6 months old has a corrected age of approximately 3.5 months. This adjustment is essential for appropriate growth evaluation during infancy.",
       },
       {
-        heading: "Most clinicians use corrected age until 2 years",
-        body: "Growth charts should be plotted using corrected age for premature babies until at least 24 months. Beyond 2 years, most premature children have caught up to their peers and corrected age becomes less relevant.",
+        heading: "Clinical interpretation by neonatal specialists",
+        body: "Growth charts should be interpreted in conjunction with your paediatrician, neonatal team, or health visitor, who evaluate serial measurements, feeding efficiency, and overall clinical history rather than isolated numbers.",
       },
       {
-        heading: "Catch-up growth is normal and expected",
-        body: "Most premature babies experience a period of accelerated catch-up growth in the first 2 years, moving up percentile lines rather than tracking steadily. This upward crossing of percentile lines is healthy and expected — it is downward crossing that warrants concern.",
+        heading: "Catch-up growth patterns",
+        body: "Many premature babies experience catch-up growth during their first two years. Individual trajectories vary widely based on birth gestation and medical history, requiring professional clinical oversight.",
       },
       {
-        heading: "Specialist growth charts exist for very premature babies",
-        body: "Babies born before 32 weeks are sometimes tracked on specialist premature growth charts rather than standard WHO charts in the early weeks and months. Your neonatal team will advise which chart is most appropriate for your baby's gestational age at birth.",
+        heading: "Specialist growth charts",
+        body: "Infants born very prematurely are frequently tracked on specialised neonatal or preterm growth charts in early months rather than standard standards. Your care team determines the appropriate chart.",
       },
     ],
     whenToUseCalculator:
-      "Enter your baby's corrected age in weeks — not their actual age. To calculate corrected age: take your baby's actual age in weeks and subtract the number of weeks they were born early. Use the result as the age input in the calculator.",
-    ctaHeading: "Check your premature baby's growth percentile",
+      "Because NurtureCalc's interactive calculator is temporarily unavailable during reference verification, growth assessment should be conducted directly with your paediatrician, health visitor, or neonatal nurse using validated clinical charts.",
+    customHowToUseHeading: "Discussing growth with your healthcare professional",
+    ctaHeading: "Review baby growth information",
     ctaBody:
-      "Enter your baby's corrected age — actual age minus weeks premature — along with their current weight. The calculator uses WHO growth standards to show where they sit on the growth curve.",
-    ctaButton: "Open Baby Weight Percentile Calculator →",
+      "Our baby weight percentile calculator is temporarily unavailable during reference verification. Read our growth information page or consult your healthcare provider for clinical assessments.",
+    ctaButton: "Read baby growth information →",
     faqs: [
       {
-        q: "How do I calculate corrected age for a premature baby?",
-        a: "Subtract the number of weeks your baby was born early from their actual age. For example, a baby born 8 weeks early who is now 20 weeks old has a corrected age of 12 weeks. Use this corrected age when entering their details into the growth chart calculator.",
+        q: "How is corrected age calculated for a premature baby?",
+        a: "Corrected age is calculated by subtracting the number of weeks a baby was born early from their actual chronological age. For instance, a baby born 8 weeks early who is 20 weeks old has a corrected age of 12 weeks.",
       },
       {
-        q: "When do premature babies catch up on growth charts?",
-        a: "Most premature babies catch up to their peers by 2 years of age, though very premature babies (born before 28 weeks) may take slightly longer. Catch-up growth typically shows as upward movement across percentile lines in the first 12–18 months.",
+        q: "Why is corrected age used on growth charts?",
+        a: "Using actual age for premature infants places them incorrectly on standard growth curves. Corrected age aligns their assessment with expected post-term development milestones, in line with guidance from neonatal health authorities.",
       },
       {
-        q: "Should I be worried if my premature baby is below the 10th percentile?",
-        a: "Not necessarily, if they are growing consistently and moving upward on their own curve using corrected age. What matters is the trend over time, not a single reading. Always discuss growth chart results for premature babies with your paediatrician or neonatal follow-up team who know your baby's full history.",
+        q: "What should I do if I have concerns about my premature baby's weight gain?",
+        a: "Any specific worry regarding weight gain, feeding efficiency, or development in premature infants should be evaluated directly by your paediatrician, neonatal team, or health visitor, who can review complete clinical records and feeding logs.",
       },
     ],
     relatedSlugs: [
@@ -629,55 +631,56 @@ export const conditionPages: ConditionPage[] = [
       "exercise-timeline-c-section",
       "safe-weight-loss-c-section",
     ],
-    breadcrumbLabel: "Premature Baby Growth Percentiles",
+    breadcrumbLabel: "Premature Baby Growth Information",
   },
   {
     slug: "baby-weight-percentile-breastfed",
     calculatorUrl: "/baby-weight-percentile/",
-    calculatorName: "Baby Weight Percentile Calculator",
+    calculatorName: "Baby Weight Percentile Information",
     metaTitle:
-      "Baby Weight Percentile for Breastfed Babies | WHO Chart Guide",
+      "Breastfed Baby Growth & WHO Standards Information | NurtureCalc",
     metaDescription:
-      "Breastfed babies grow differently after 3 months. Learn why WHO charts are designed for breastfed babies and how to read your baby's percentile accurately.",
-    h1: "Baby Weight Percentiles for Breastfed Babies",
+      "Learn how WHO growth standards account for breastfed infant growth patterns. (NurtureCalc calculator temporarily unavailable).",
+    h1: "Breastfed Baby Growth and WHO Standards",
     intro:
-      "Breastfed babies and formula-fed babies grow at different rates, particularly after the 3-month mark. Older growth charts were based on formula-fed infant populations and caused widespread unnecessary anxiety in parents of healthy breastfed babies who appeared to be 'dropping' on those charts. The WHO Child Growth Standards used by our calculator were specifically developed using data from optimally breastfed babies in six countries, making them the appropriate standard for tracking breastfed infant growth.",
+      "Breastfed infants exhibit distinct growth velocity patterns, particularly after the first three months. Note: NurtureCalc's baby-weight calculator is temporarily unavailable while its reference data and calculations are verified. This guide provides general educational background on infant growth standards based on the [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards/standards/weight-for-age).",
     keyPoints: [
       {
-        heading: "WHO charts are calibrated for breastfed babies",
-        body: "The WHO growth standards were developed from a study of healthy, optimally breastfed babies. This means the growth curves reflect what breastfed growth actually looks like — including the natural slowdown between 3–6 months that older charts incorrectly flagged as faltering growth.",
+        heading: "WHO growth standards reference population",
+        body: "The World Health Organization international growth standards were established using data from healthy, breastfed infants across diverse international settings, providing a benchmark reflecting normative breastfed development.",
       },
       {
-        heading: "Breastfed babies often slow in weight gain after 3 months",
-        body: "It is entirely normal for breastfed babies to gain weight more slowly between 3–6 months compared to formula-fed peers. This is physiologically normal breastfed growth, not a feeding problem. Parents using older CDC charts often received unnecessary supplementation advice during this period.",
+        heading: "Individual growth trajectories",
+        body: "Infant weight gain varies across individuals. Evaluating a series of measurements over time with a healthcare provider is significantly more informative than relying on a single measurement.",
       },
       {
-        heading: "Frequent nursing does not always mean inadequate intake",
-        body: "Breastfed babies nurse more frequently than formula-fed babies by design — breast milk digests faster than formula. A baby nursing every 1.5–2 hours is not necessarily under-fed. Wet nappy output and developmental progress are more reliable indicators of adequate intake than nursing frequency alone.",
+        heading: "Evaluating feeding adequacy",
+        body: "While adequate wet nappies and developmental progress provide general context, nutritional and growth adequacy cannot be conclusively determined by nappy counts alone and require clinical evaluation.",
       },
       {
-        heading: "Supply and demand regulates itself naturally",
-        body: "Breast milk production is driven by removal — the more frequently and effectively the breast is emptied, the more milk is produced. A breastfed baby who appears to be gaining slowly but has adequate nappy output and normal developmental milestones is almost always getting enough.",
+        heading: "Professional guidance",
+        body: "Always consult your midwife, health visitor, or paediatrician if you have questions regarding your baby's weight gain, feeding patterns, or overall development.",
       },
     ],
     whenToUseCalculator:
-      "Use the calculator with your baby's actual age in weeks. The WHO standards it uses are already calibrated for breastfed growth — no adjustment is needed. Compare results over multiple measurements to assess your baby's individual growth trend.",
-    ctaHeading: "Check your breastfed baby's growth percentile",
+      "Consult your midwife, health visitor, or paediatrician for professional evaluation of your baby's growth curve and feeding pattern.",
+    customHowToUseHeading: "Discussing growth with your healthcare professional",
+    ctaHeading: "Review baby growth information",
     ctaBody:
-      "Enter your baby's age in weeks and current weight. The calculator uses WHO growth standards — calibrated for breastfed babies — to show where your baby sits and what the result means.",
-    ctaButton: "Open Baby Weight Percentile Calculator →",
+      "Our baby weight percentile calculator is temporarily unavailable during reference verification. Visit our growth information page or speak with your health visitor for personalised support.",
+    ctaButton: "Read baby growth information →",
     faqs: [
       {
-        q: "Why does my breastfed baby seem to drop percentiles after 3 months?",
-        a: "This is a well-documented pattern in breastfed babies and reflects normal physiological growth, not a feeding problem. The WHO charts used in our calculator account for this natural slowdown. If your baby is alert, producing adequate wet nappies, and meeting milestones, the slowdown in weight gain is almost always normal.",
+        q: "Why do WHO growth standards differ from older charts?",
+        a: "The World Health Organization established international growth standards using data from breastfed infants raised in supportive environments across multiple countries, providing a benchmark reflecting normative breastfed development.",
       },
       {
-        q: "Are breastfed babies lighter than formula-fed babies?",
-        a: "From around 3–6 months, breastfed babies do tend to be slightly lighter on average than formula-fed peers. This is normal and not a cause for concern. The WHO charts reflect this difference — they were built from breastfed baby data.",
+        q: "What factors are evaluated during an infant growth assessment?",
+        a: "Clinicians evaluate multiple indicators including serial weight measurements on appropriate charts, overall physical examination, hydration status, feeding efficiency, and developmental progress.",
       },
       {
-        q: "How do I know if my breastfed baby is getting enough milk?",
-        a: "The most reliable indicators are adequate wet nappies (6+ per day from day 5 onwards), consistent weight gain on their own curve, alert and settled behaviour between feeds, and meeting developmental milestones. If you have concerns, speak to your midwife or health visitor before adding formula supplementation.",
+        q: "When should I consult a healthcare professional regarding my baby's feeding?",
+        a: "Always consult your midwife, health visitor, or doctor promptly if you have concerns about your baby's feeding, output, lethargy, or weight changes.",
       },
     ],
     relatedSlugs: [
@@ -685,6 +688,6 @@ export const conditionPages: ConditionPage[] = [
       "breastfeeding-calories-toddler",
       "breastfeeding-calories-twins",
     ],
-    breadcrumbLabel: "Breastfed Baby Growth Percentiles",
+    breadcrumbLabel: "Breastfed Baby Growth Information",
   },
 ];

@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect, ReactNode } from "react";
+import { createContext, useContext, useState, useSyncExternalStore, ReactNode } from "react";
 
 export type UnitSystem = "metric" | "imperial";
 
@@ -12,24 +12,40 @@ interface UnitContextType {
 const UnitContext = createContext<UnitContextType | undefined>(undefined);
 
 export function UnitProvider({ children }: { children: ReactNode }) {
-  const [system, setSystemState] = useState<UnitSystem>("metric");
-  const [mounted, setMounted] = useState(false);
+  const [overrideSystem, setOverrideSystem] = useState<UnitSystem | null>(null);
 
-  useEffect(() => {
-    setMounted(true);
-    const saved = localStorage.getItem("nurturecalc_unit_system");
-    if (saved === "metric" || saved === "imperial") {
-      setSystemState(saved);
-    }
-  }, []);
+  const storedSystem = useSyncExternalStore(
+    (callback) => {
+      window.addEventListener("storage", callback);
+      return () => window.removeEventListener("storage", callback);
+    },
+    () => {
+      try {
+        const saved = localStorage.getItem("nurturecalc_unit_system");
+        if (saved === "metric" || saved === "imperial") {
+          return saved as UnitSystem;
+        }
+      } catch {
+        // Storage unavailable or restricted
+      }
+      return "metric" as UnitSystem;
+    },
+    () => "metric" as UnitSystem
+  );
+
+  const system = overrideSystem !== null ? overrideSystem : storedSystem;
 
   const setSystem = (newSystem: UnitSystem) => {
-    setSystemState(newSystem);
-    localStorage.setItem("nurturecalc_unit_system", newSystem);
+    setOverrideSystem(newSystem);
+    try {
+      localStorage.setItem("nurturecalc_unit_system", newSystem);
+    } catch {
+      // Storage unavailable or restricted
+    }
   };
 
   return (
-    <UnitContext.Provider value={{ system: mounted ? system : "metric", setSystem }}>
+    <UnitContext.Provider value={{ system, setSystem }}>
       {children}
     </UnitContext.Provider>
   );

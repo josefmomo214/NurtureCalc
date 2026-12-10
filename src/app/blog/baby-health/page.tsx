@@ -111,20 +111,23 @@ export default function BabyHealthCategory() {
           ))}
         </div>
 
-        <div className="mt-12 bg-[#FFFDF9] rounded-2xl p-6 shadow-sm">
+        <div className="mt-12 bg-[#FFFDF9] rounded-2xl p-6 shadow-sm border border-amber-200">
+          <div className="flex items-center gap-2 mb-3">
+            <span className="bg-amber-100 text-amber-800 text-[10px] font-label font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+              Temporarily Unavailable
+            </span>
+          </div>
           <h3 className="text-2xl font-serif text-[#3D2C2C] mb-3">
-            Track your baby&apos;s growth
+            Baby Growth Charts &amp; Information
           </h3>
           <p className="text-[#3D2C2C]/70 leading-relaxed mb-6">
-            The Baby Weight Percentile Calculator uses WHO growth standards to show where your
-            baby sits compared to other babies of the same age and sex — and what the number
-            actually means.
+            Our baby weight percentile calculator is temporarily unavailable while its reference data is verified. You can read our detailed guides on WHO growth standards, percentiles, and what normal weight gain looks like in the first year.
           </p>
           <Link
             href="/baby-weight-percentile/"
             className="inline-block bg-gradient-to-r from-[#E8A0A8] to-[#D58A92] text-white px-8 py-3 rounded-full font-label uppercase tracking-widest text-sm font-bold shadow-md hover:shadow-lg transition-all"
           >
-            Open Baby Weight Calculator →
+            Read baby growth information →
           </Link>
         </div>
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 const calculators = [
   {
     name: "Safe Weight Loss Rate Calculator",
-    description: "Plan your postpartum weight journey with safety and milk supply in mind.",
+    description: "Read about safe weight loss. Weight loss calculators are temporarily unavailable while evidence is verified.",
     href: "/safe-weight-loss",
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -43,7 +43,7 @@ const calculators = [
   },
   {
     name: "Baby Weight Percentile Calculator",
-    description: "Track your baby's growth using global health standards.",
+    description: "Read about baby growth charts. Percentile calculation is temporarily unavailable while reference data is verified.",
     href: "/baby-weight-percentile",
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -60,7 +60,7 @@ export default function CalculatorGrid() {
         <h2 className="text-3xl md:text-4xl font-serif text-[#3D2C2C] text-center mb-12">Postpartum Health Calculators</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {calculators.map((calc) => {
-            const isUnavailable = calc.name.includes("Baby Weight Percentile");
+            const isUnavailable = calc.name.includes("Baby Weight Percentile") || calc.name.includes("Safe Weight Loss Rate");
             return (
               <div 
                 key={calc.name} 
@@ -89,7 +89,7 @@ export default function CalculatorGrid() {
                   href={calc.href}
                   className="mt-8 inline-flex items-center text-[#E8A0A8] font-label font-bold text-sm tracking-widest hover:gap-3 transition-all uppercase"
                 >
-                  {isUnavailable ? "View Info & Guidelines →" : "Open Calculator →"}
+                  {isUnavailable ? (calc.name.includes("Baby Weight") ? "Read baby growth information →" : "Read weight-loss information →") : "Open Calculator →"}
                 </Link>
               </div>
             );

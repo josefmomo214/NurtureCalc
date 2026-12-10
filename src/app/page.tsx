@@ -9,14 +9,14 @@ import { weekPages } from "@/data/week-pages";
 
 export const metadata: Metadata = {
   title: "Free Postpartum Health Calculators for New Mothers | NurtureCalc",
-  description: "Free science-based postpartum calculators for new mothers. Safe weight loss, breastfeeding calories, exercise timelines, pelvic floor recovery & baby growth charts.",
+  description: "Explore free postpartum calculators and guides covering breastfeeding nutrition, weight changes, exercise, pelvic-floor recovery, and baby growth.",
   keywords: "postpartum calculator, breastfeeding calories, return to exercise after birth, pelvic floor recovery, baby weight percentile",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Free Postpartum Health Calculators for New Mothers | NurtureCalc",
-    description: "Free science-based postpartum calculators for new mothers. Safe weight loss, breastfeeding calories, exercise timelines, pelvic floor recovery & baby growth charts.",
+    description: "Explore free postpartum calculators and guides covering breastfeeding nutrition, weight changes, exercise, pelvic-floor recovery, and baby growth.",
     url: 'https://nurturecalc.com/',
     type: 'website',
   },
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "How accurate are the calculators?",
-    a: "NurtureCalc tools use established clinical formulas and WHO growth standards. Results are estimates — always discuss your specific situation with your midwife or doctor.",
+    a: "NurtureCalc tools provide estimates to help support your postpartum journey. Results are estimates — always discuss your specific situation with your midwife or doctor.",
   },
   {
     q: "When can I start using these tools after birth?",
@@ -72,7 +72,7 @@ export default function Home() {
             "@type": "Organization",
             "name": "NurtureCalc",
             "url": "https://nurturecalc.com",
-            "description": "Free science-based postpartum health calculators for new mothers.",
+            "description": "Free postpartum health calculators and guides for new mothers.",
             "logo": "https://nurturecalc.com/og-image.jpg",
             "sameAs": [
               "https://www.facebook.com/profile.php?id=61573471182996",
@@ -149,7 +149,7 @@ export default function Home() {
             <div className="space-y-5">
               <h2 className="text-3xl md:text-4xl font-serif text-[#3D2C2C]">What is NurtureCalc?</h2>
               <p className="text-base md:text-lg text-[#3D2C2C]/80 leading-relaxed">
-                NurtureCalc is a free postpartum health calculator platform built for new mothers. Every tool is grounded in clinical guidelines — including WHO growth charts for baby tracking and the Mifflin-St Jeor formula for calorie estimation. The calculators are designed to support the full fourth trimester: recovery, nutrition, breastfeeding, and your baby&apos;s growth. No account, no sign-up, no fee.
+                NurtureCalc brings together free postpartum calculators, recovery guides, and baby-growth information. Explore topics including breastfeeding nutrition, weight changes, exercise, and pelvic-floor recovery. These resources provide general information and do not replace individual advice from a qualified healthcare professional.
               </p>
             </div>
 

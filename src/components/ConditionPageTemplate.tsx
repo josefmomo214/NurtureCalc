@@ -83,7 +83,7 @@ export default function ConditionPageTemplate({ data: d }: Props) {
         {/* When to use */}
         <section className="mb-16 max-w-3xl">
           <h2 className="text-2xl font-serif text-[#3D2C2C] mb-4">
-            How to use {d.calculatorName.toLowerCase().replace("calculator", "the calculator").replace("estimator", "the estimator").replace("tool", "the tool")}
+            {d.customHowToUseHeading || `How to use ${d.calculatorName.toLowerCase().replace("calculator", "the calculator").replace("estimator", "the estimator").replace("tool", "the tool")}`}
           </h2>
           <p className="text-[#3D2C2C]/70 leading-relaxed text-lg">
             {d.whenToUseCalculator}

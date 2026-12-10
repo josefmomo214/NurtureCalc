@@ -2,14 +2,14 @@ import { Metadata } from 'next';
 import SafeWeightLossContent from './SafeWeightLossContent';
 
 export const metadata: Metadata = {
-  title: 'Safe Postpartum Weight Loss Calculator | NurtureCalc',
-  description: 'Find your safe weekly weight loss rate while breastfeeding. Our free calculator accounts for your weeks postpartum and feeding status. No sign-up required.',
+  title: 'Safe Postpartum Weight Loss Guide & Information | NurtureCalc',
+  description: 'Read about safe postpartum weight loss, breastfeeding calorie needs, and recovery timelines. Weight loss calculators are temporarily unavailable while evidence is verified.',
   alternates: {
     canonical: '/safe-weight-loss',
   },
   openGraph: {
-    title: 'Safe Postpartum Weight Loss Calculator | NurtureCalc',
-    description: 'Find your safe weekly weight loss rate while breastfeeding. Our free calculator accounts for your weeks postpartum and feeding status.',
+    title: 'Safe Postpartum Weight Loss Guide & Information | NurtureCalc',
+    description: 'Read about safe postpartum weight loss, breastfeeding calorie needs, and recovery timelines. Weight loss calculators are temporarily unavailable while evidence is verified.',
     url: 'https://nurturecalc.com/safe-weight-loss',
     type: 'website',
   },
@@ -48,23 +48,12 @@ export default function SafeWeightLoss() {
     ]
   };
 
-  const webAppJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Safe Postpartum Weight Loss Calculator",
-    "description": "Calculate a safe weekly weight loss rate after birth that protects your milk supply and supports postpartum recovery.",
-    "url": "https://nurturecalc.com/safe-weight-loss/",
-    "applicationCategory": "HealthApplication",
-    "operatingSystem": "Web",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  };
-
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nurturecalc.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Safe Postpartum Weight Loss Calculator", "item": "https://nurturecalc.com/safe-weight-loss/" }
+      { "@type": "ListItem", "position": 2, "name": "Safe Postpartum Weight Loss Guide", "item": "https://nurturecalc.com/safe-weight-loss/" }
     ]
   };
 
@@ -73,10 +62,6 @@ export default function SafeWeightLoss() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppJsonLd) }}
       />
       <script
         type="application/ld+json"

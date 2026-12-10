@@ -29,26 +29,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/nutrition',
     '/blog/recovery',
   ].map((route) => ({
-    url: `${baseUrl}${route}/`,
+    url: route === '' ? `${baseUrl}/` : `${baseUrl}${route}`,
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1.0 : route.startsWith('/blog/') || route.startsWith('/guides') || route.includes('week') ? 0.8 : 0.9,
   }));
 
   const blogRoutes = blogPosts.map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}/`,
-    lastModified: post.publishedAt ? new Date(post.publishedAt) : undefined,
+    url: `${baseUrl}/blog/${post.slug}`,
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   }));
 
   const conditionRoutes = conditionPages.map((page) => ({
-    url: `${baseUrl}/${page.slug}/`,
+    url: `${baseUrl}/${page.slug}`,
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   }));
 
   const weekRoutes = weekPages.map((page) => ({
-    url: `${baseUrl}/${page.slug}/`,
+    url: `${baseUrl}/${page.slug}`,
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   }));

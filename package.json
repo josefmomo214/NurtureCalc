@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "node server.js"
+    "start": "node server.js",
+    "test:baby-percentile": "npx tsx src/utils/babyPercentile.test.ts"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -32,6 +33,7 @@
     "eslint-config-next": "16.2.1",
     "nodemon": "^3.1.14",
     "tailwindcss": "^4",
+    "tsx": "^4.23.15",
     "typescript": "^5",
     "uglify-js": "^3.19.3"
   }

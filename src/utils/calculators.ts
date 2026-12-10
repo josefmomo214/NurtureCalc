@@ -2,13 +2,7 @@
 
 // 1. Safe Weight Loss Rate
 export function calculateSafeWeightLoss(weeks: number, isBreastfeeding: boolean) {
-  if (isBreastfeeding) {
-    if (weeks < 12) return { maxRate: 0.25, message: "A very gentle rate of up to 0.25 kg per week is safest while establishing your milk supply in the first 12 weeks." };
-    return { maxRate: 0.5, message: "A moderate rate of up to 0.5 kg per week is generally safe after 12 weeks of breastfeeding." };
-  } else {
-    if (weeks < 6) return { maxRate: 0, message: "We recommend waiting until at least 6 weeks postpartum before actively trying to lose weight to prioritize your initial recovery." };
-    return { maxRate: 0.75, message: "A rate of up to 0.75 kg per week is considered a relatively safe upper limit after your initial 6-week recovery phase." };
-  }
+  throw new Error("Safe weight loss rate calculations are temporarily unavailable while evidence is being verified.");
 }
 
 // 2. Breastfeeding Calorie Needs Estimator (TDEE)

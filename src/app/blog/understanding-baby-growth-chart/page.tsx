@@ -287,13 +287,16 @@ export default function GrowthChartGuide() {
 
           {/* CTA Box */}
           <div className="not-prose my-12 bg-white rounded-3xl p-8 border border-[#E8A0A8]/30 shadow-[0_4px_20px_rgba(232,160,168,0.1)] text-center space-y-4">
-            <h3 className="text-xl font-serif text-[#3D2C2C]">Check your baby's current track</h3>
-            <p className="text-[#3D2C2C]/70">Easily find your baby's percentile using the global WHO growth standards.</p>
+            <span className="inline-block bg-amber-100 text-amber-800 text-[10px] font-label font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-1">
+              Calculator Temporarily Unavailable
+            </span>
+            <h3 className="text-xl font-serif text-[#3D2C2C]">Read about baby growth charts</h3>
+            <p className="text-[#3D2C2C]/70">Our percentile calculator is temporarily unavailable while reference data is verified. Explore our comprehensive guide and WHO growth standards information.</p>
             <Link
               href="/baby-weight-percentile/"
               className="inline-block bg-[#E8A0A8] hover:bg-[#D58A92] text-white px-8 py-3 rounded-full font-label uppercase tracking-widest text-sm font-bold transition-all shadow-md hover:shadow-lg"
             >
-              Use our Baby Weight Percentile Calculator →
+              Read baby growth information →
             </Link>
           </div>
 
