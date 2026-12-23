@@ -4,7 +4,7 @@ export const nutritionGuideContent = {
     readTime: "15 min read",
     title: "Postpartum Nutrition: What to Eat to Heal, Recover and Thrive",
     subtitle: "Heal, Recover and Thrive",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "19 May 2026",
     reviewNote: "Reviewed by NurtureCalc Dietitians — Grounded in evidence-based maternal health."

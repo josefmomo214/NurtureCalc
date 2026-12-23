@@ -3,7 +3,7 @@ export const cSectionRecoveryContent = {
     category: "Recovery",
     readTime: "25 min read",
     title: "C-Section Recovery: What to Expect Week by Week",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "15 March 2026",
     updatedDate: "11 April 2026",
     reviewNote: "Evidence-based guide aligned with ACOG, NHS, and RCOG clinical standards for postpartum recovery."

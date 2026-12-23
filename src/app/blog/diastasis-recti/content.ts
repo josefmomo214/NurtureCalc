@@ -4,7 +4,7 @@ export const diastasisRectiContent = {
     readTime: "15 min read",
     title: "Diastasis Recti: What It Is, How to Check for It and How to Heal It",
     subtitle: "A Guide to Restoring Your Core from the Inside Out",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "19 May 2026",
     reviewNote: "Reviewed by Women's Health Physiotherapy Experts — Grounded in ACOG and POGP guidelines."

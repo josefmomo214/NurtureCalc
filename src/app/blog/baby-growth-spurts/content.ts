@@ -4,7 +4,7 @@ export const babyGrowthSpurtsContent = {
     readTime: "8 min read",
     title: "Baby Growth Spurts: What They Are, When They Happen and How to Survive Them",
     subtitle: "When They Happen and How to Survive Them",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "10 April 2026",
     reviewNote: "Reviewed by Pediatric Nurses and IBCLCs — Grounded in global child health standards."

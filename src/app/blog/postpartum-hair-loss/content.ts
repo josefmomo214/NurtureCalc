@@ -3,7 +3,7 @@ export const postpartumHairLossContent = {
     category: "Recovery",
     readTime: "12 min read",
     title: "Postpartum Hair Loss: When It Starts, When It Stops, and What's Normal",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "10 April 2026",
     reviewNote: "Reviewed by Maternal Health Experts — Grounded in evidence-based research."

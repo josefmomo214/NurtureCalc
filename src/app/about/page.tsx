@@ -8,10 +8,10 @@ export const metadata: Metadata = {
     canonical: '/about',
   },
   title: "About NurtureCalc — Our Mission & How Our Tools Work",
-  description: "Learn how NurtureCalc's free postpartum calculators are built, what medical guidelines they use, and the team behind them.",
+  description: "Learn how NurtureCalc's free postpartum calculators are built, what guidelines they use, and the team behind them.",
   openGraph: {
     title: "About NurtureCalc — Our Mission & How Our Tools Work",
-    description: "Learn how NurtureCalc's free postpartum calculators are built, what medical guidelines they use, and the team behind them.",
+    description: "Learn how NurtureCalc's free postpartum calculators are built, what guidelines they use, and the team behind them.",
     url: 'https://nurturecalc.com/about',
     type: 'website',
   },
@@ -26,7 +26,7 @@ export default function AboutPage() {
       "name": "NurtureCalc",
       "url": "https://nurturecalc.com",
       "logo": "https://nurturecalc.com/logo.png",
-      "description": "Free, science-based postpartum health tools for new mothers.",
+      "description": "Free postpartum health tools for new mothers.",
     }
   };
 
@@ -54,7 +54,7 @@ export default function AboutPage() {
               Built for the Moments When You Need <span className="text-[#E8A0A8] italic">Answers, Not Another App</span>
             </h1>
             <p className="text-xl md:text-2xl text-[#3D2C2C]/60 font-serif italic max-w-2xl mx-auto">
-              Free, science-based tools. No sign-up. No noise. Just answers.
+              Free tools. No sign-up. No noise. Just answers.
             </p>
           </div>
         </section>
@@ -72,7 +72,7 @@ export default function AboutPage() {
                 What already exists online is often scattered, paywalled, or generic. Most calculators are built for general weight loss or fitness enthusiasts, rather than the specific, delicate needs of a healing, breastfeeding mother. None of it felt right — it was either too commercial or too impersonal.
               </p>
               <p className="font-serif text-[#3D2C2C] text-xl italic py-6 border-l-4 border-[#E8A0A8]/30 pl-8">
-                "So we built NurtureCalc — a single, free place where every answer is grounded in real medical guidelines and presented in plain, human language. No agenda. No upsell. Just the information your body deserves."
+                "So we built NurtureCalc — a single, free place where each tool and guide is researched from published public-health guidance and presented in plain, human language. No agenda. No upsell. Just the information your body deserves."
               </p>
             </div>
           </section>
@@ -81,7 +81,7 @@ export default function AboutPage() {
           <section className="space-y-12">
             <div className="text-center space-y-4">
               <h2 className="text-3xl font-serif text-[#3D2C2C]">How Our Tools Work</h2>
-              <p className="text-[#E8A0A8] font-label font-bold tracking-widest uppercase text-sm">Every calculator is built on a named medical standard</p>
+              <p className="text-[#E8A0A8] font-label font-bold tracking-widest uppercase text-sm">Each calculator names the formula or guidance it is based on</p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -102,24 +102,24 @@ export default function AboutPage() {
             <h2 className="text-3xl font-serif text-[#3D2C2C]">Our Editorial Standards</h2>
             <p className="text-[#E8A0A8] font-label font-bold tracking-widest uppercase text-sm">We hold ourselves to a simple standard: cite it or don't say it.</p>
             <p className="text-[#3D2C2C]/70 leading-relaxed max-w-2xl mx-auto text-base">
-              All tools and articles on NurtureCalc are based on published medical guidelines. We periodically review our content to ensure it reflects current guidance. NurtureCalc is an informational resource and is not a substitute for advice from your doctor, midwife or health visitor. When in doubt, always consult a qualified healthcare professional.
+              Our tools and guides are researched from published guidance by public-health bodies and professional organisations, with the method and sources named on each page. NurtureCalc is published by the NurtureCalc Editorial Team, who are not clinicians, and its content is not reviewed by a doctor or midwife. It is general information, not a substitute for advice from your own healthcare professional.
             </p>
           </section>
 
-          {/* SECTION 5 — Meet the Team */}
+          {/* SECTION 5 — Who Publishes NurtureCalc */}
           <section className="space-y-12">
-            <h2 className="text-3xl font-serif text-[#3D2C2C] text-center">Meet the Team</h2>
+            <h2 className="text-3xl font-serif text-[#3D2C2C] text-center">Who Publishes NurtureCalc</h2>
             <div className="bg-[#F9E4E8]/30 p-10 md:p-16 rounded-[3rem] flex flex-col md:flex-row items-center gap-12 max-w-3xl mx-auto">
               <div className="w-24 h-24 rounded-full bg-[#F9E4E8] flex-shrink-0 flex items-center justify-center text-[#E8A0A8] font-serif text-2xl">
                 NC
               </div>
               <div className="space-y-4 text-center md:text-left">
                 <div>
-                  <h3 className="text-2xl font-serif text-[#3D2C2C]">NurtureCalc Team</h3>
-                  <p className="text-xs text-[#E8A0A8] font-label font-bold tracking-widest uppercase mt-1">Founder of NurtureCalc | Passionate about evidence-based postpartum care</p>
+                  <h3 className="text-2xl font-serif text-[#3D2C2C]">NurtureCalc Editorial Team</h3>
+                  <p className="text-xs text-[#E8A0A8] font-label font-bold tracking-widest uppercase mt-1">Independent publisher of free postpartum calculators and guides</p>
                 </div>
                 <p className="text-[#3D2C2C]/80 leading-relaxed">
-                  NurtureCalc was built out of a simple belief — that every new mother deserves clear, trustworthy answers about her own recovery. We created these free tools so you never have to piece together conflicting advice from unreliable sources again. Every calculator on this site is grounded in published medical guidelines and presented in plain, human language.
+                  NurtureCalc exists because postpartum answers are often scattered, paywalled or written for someone else's body. We publish free calculators and guides that name their method, show their sources and state their limits, so you can decide what to discuss with your midwife, health visitor or doctor.
                 </p>
               </div>
             </div>

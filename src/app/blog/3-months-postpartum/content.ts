@@ -3,7 +3,7 @@ export const threeMonthsPostpartumContent = {
     category: "Recovery",
     readTime: "9 min read",
     title: "3 Months Postpartum: What to Expect",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "13 April 2026",
     updatedDate: "26 April 2026",
     reviewNote: "Reviewed against NHS and ACOG guidelines",

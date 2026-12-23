@@ -3,14 +3,14 @@ import Footer from "@/components/Footer";
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About NurtureCalc — Our Mission & How Our Tools Work',
-  description: 'Learn how NurtureCalc\'s free postpartum calculators are built, what medical guidelines they use, and the team behind them.',
+  title: 'NurtureCalc Editorial Team — Who Publishes NurtureCalc | NurtureCalc',
+  description: 'Who publishes NurtureCalc, how its postpartum calculators and guides are researched, and the limits of its editorial review.',
   alternates: {
     canonical: '/author/nurturecalc-team',
   },
   openGraph: {
-    title: 'About NurtureCalc — Our Mission & How Our Tools Work',
-    description: 'Learn how NurtureCalc\'s free postpartum calculators are built, what medical guidelines they use, and the team behind them.',
+    title: 'NurtureCalc Editorial Team — Who Publishes NurtureCalc | NurtureCalc',
+    description: 'Who publishes NurtureCalc, how its postpartum calculators and guides are researched, and the limits of its editorial review.',
     url: 'https://nurturecalc.com/author/nurturecalc-team',
     type: 'website',
   },
@@ -19,10 +19,10 @@ export const metadata: Metadata = {
 export default function AuthorPage() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
+    "@type": "Organization",
     "name": "NurtureCalc Editorial Team",
     "url": "https://nurturecalc.com/author/nurturecalc-team/",
-    "description": "A group of health researchers and postnatal specialists dedicated to providing evidence-based recovery tools for new mothers."
+    "description": "The publishing label for NurtureCalc's postpartum calculators and guides. Content is researched from published public-health guidance and is not reviewed by a clinician."
   };
 
   return (
@@ -37,10 +37,10 @@ export default function AuthorPage() {
         <article className="space-y-16">
           <header className="space-y-6 text-center max-w-2xl mx-auto">
             <h1 className="text-4xl md:text-6xl tracking-tight text-[#3D2C2C] font-serif">
-              The NurtureCalc Team
+              The NurtureCalc Editorial Team
             </h1>
             <p className="text-[#E8A0A8] text-xl md:text-2xl font-serif italic">
-              Evidence-based health information for every stage of motherhood.
+              Free postpartum calculators and guides, researched from published guidance and written in plain language.
             </p>
           </header>
 
@@ -48,18 +48,18 @@ export default function AuthorPage() {
           <section className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-[#E8A0A8]/10 space-y-6">
             <h2 className="text-2xl font-serif text-[#3D2C2C]">Our Content Methodology</h2>
             <p className="text-[#3D2C2C]/70 leading-relaxed">
-              The NurtureCalc Editorial Team consists of health researchers and content specialists committed to educational transparency. We don't believe in "one-size-fits-all" advice; instead, we provide the data you need to understand your own body's recovery benchmarks.
+              NurtureCalc Editorial Team is the publishing label for this site. We are not doctors, midwives, physiotherapists or dietitians, and our content is not reviewed by a clinician. We research published guidance from public-health bodies and professional organisations, explain the method behind each calculator, and link to the sources so you can check them yourself.
             </p>
             <p className="text-[#3D2C2C]/70 leading-relaxed">
-              Every tool and calculator on this site is built using validated clinical formulas and reviewed against current guidelines from established medical bodies. You can read more about our process in our <a href="/editorial-standards" className="text-[#E8A0A8] hover:underline font-bold">Editorial Standards</a>.
+              Where a calculator uses a published formula or reference dataset, the calculator page names it. Where guidance differs between organisations or depends on your own recovery, we say so and point you to your midwife, health visitor or doctor. Read more in our <a href="/editorial-standards" className="text-[#E8A0A8] hover:underline font-bold">Editorial Standards</a>.
             </p>
           </section>
 
           {/* Primary Sources */}
           <section className="space-y-8">
             <div className="text-center md:text-left">
-              <h2 className="text-3xl font-serif text-[#3D2C2C]">Primary Clinical Sources</h2>
-              <p className="text-[#3D2C2C]/60 mt-2">We rely on data from these leading health organizations:</p>
+              <h2 className="text-3xl font-serif text-[#3D2C2C]">Sources We Start From</h2>
+              <p className="text-[#3D2C2C]/60 mt-2">Depending on the topic, we start from published guidance such as:</p>
             </div>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {[
@@ -68,7 +68,7 @@ export default function AuthorPage() {
                 "American College of Obstetricians and Gynecologists (ACOG)",
                 "Academy of Breastfeeding Medicine (ABM)",
                 "La Leche League International",
-                "Peer-Reviewed Medical Journals (The Lancet, JOGNN)"
+                "Published research cited on the relevant article or calculator page"
               ].map((source, index) => (
                 <li key={index} className="flex items-start gap-3 p-4 bg-white rounded-2xl border border-[#E8A0A8]/10 text-[#3D2C2C]/80">
                   <span className="text-[#E8A0A8] mt-1">•</span>
@@ -82,7 +82,7 @@ export default function AuthorPage() {
           <section className="bg-[#FCE4E8]/30 p-8 md:p-12 rounded-3xl space-y-4">
             <h2 className="text-2xl font-serif text-[#3D2C2C]">Trust & Transparency</h2>
             <p className="text-[#3D2C2C]/80 leading-relaxed italic">
-              Our team manually verifies every clinical formula integrated into our calculators. We cite our sources transparently so you can verify the data for yourself. NurtureCalc remains an independent resource specifically designed to support, not replace, the relationship between a patient and their doctor.
+              We check calculator inputs, formulas and worked examples against the sources named on each tool page, and we correct errors when readers report them. NurtureCalc is an independent educational resource. It supports, and never replaces, advice from your own doctor, midwife, health visitor or other qualified professional. Corrections and questions: hello@nurturecalc.com.
             </p>
           </section>
         </article>

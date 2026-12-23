@@ -108,10 +108,10 @@ export default function GrowthChartGuide() {
               </div>
               <div className="space-y-1">
                 <span className="text-sm font-label font-bold tracking-wide text-[#3D2C2C]">
-                  Olivia-P · NurtureCalc Team
+                  NurtureCalc Editorial Team
                 </span>
                 <p className="text-xs font-label text-[#3D2C2C]/70">
-                  Written by Olivia-P, NurtureCalc Team
+                  Published by the NurtureCalc Editorial Team
                 </p>
                 <p className="text-[11px] font-label text-[#3D2C2C]/50 tracking-wide uppercase mt-1">
                   Published 31 March 2026 · Updated 10 April 2026

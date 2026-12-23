@@ -4,7 +4,7 @@ export const postpartumBodyChangesContent = {
     readTime: "9 min read",
     title: "Postpartum Body Changes Nobody Warns You About",
     subtitle: "The Honest Guide to What Is Happening and Why It's All Normal",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "10 April 2026",
     reviewNote: "Reviewed by Maternal Health Experts — Grounded in evidence-based research."

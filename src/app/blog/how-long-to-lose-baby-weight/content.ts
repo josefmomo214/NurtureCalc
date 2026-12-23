@@ -4,7 +4,7 @@ export const babyWeightContent = {
     readTime: "12 min read",
     title: "How Long Does It Take to Lose the Baby Weight?",
     subtitle: "(An Honest Answer)",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "10 April 2026",
     reviewNote: "Scientifically reviewed against medical guidelines from ACOG and ABM."

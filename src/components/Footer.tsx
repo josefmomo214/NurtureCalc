@@ -24,7 +24,7 @@ export default function Footer() {
               { label: "Affiliate Disclosure", href: "/affiliate-disclosure" },
               { label: "Editorial Standards", href: "/editorial-standards" },
               { label: "About", href: "/about" },
-              { label: "NurtureCalc Team", href: "/author/nurturecalc-team" },
+              { label: "Editorial Team", href: "/author/nurturecalc-team" },
               { label: "Contact", href: "/contact" }
             ].map((link) => (
               <Link

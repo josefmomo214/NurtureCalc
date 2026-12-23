@@ -4,7 +4,7 @@ export const periodsGuideContent = {
     readTime: "12 min read",
     title: "Breastfeeding and Periods: When Will Your Cycle Return?",
     subtitle: "When Will Your Cycle Return?",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "19 May 2026",
     reviewNote: "Reviewed by NurtureCalc Health Experts — Grounded in evidence-based maternal health."

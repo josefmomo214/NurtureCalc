@@ -4,7 +4,7 @@ export const pelvicFloorDysfunctionContent = {
     readTime: "10 min read",
     title: "Signs of Postpartum Pelvic Floor Dysfunction — And What To Do About Them",
     subtitle: "What To Do About Them",
-    author: "Olivia-P · NurtureCalc Team",
+    author: "NurtureCalc Editorial Team",
     publishedDate: "31 March 2026",
     updatedDate: "10 April 2026",
     reviewNote: "Reviewed byPelvic Health Physiotherapists — Grounded in evidence-based maternal health."
