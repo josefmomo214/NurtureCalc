@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "When can I start using these tools after birth?",
-    a: "You can use most tools from day one postpartum. The Safe Weight Loss and Exercise Timeline tools include guidance specific to your weeks postpartum.",
+    a: "You can use most tools from day one postpartum. The Safe Postpartum Weight Loss Guide and the Exercise Timeline tool include guidance specific to your weeks postpartum.",
   },
   {
     q: "Are the tools suitable for C-section mothers?",

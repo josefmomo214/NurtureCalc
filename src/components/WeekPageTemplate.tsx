@@ -161,7 +161,7 @@ export default function WeekPageTemplate({ data: d }: Props) {
             href={d.calculatorHighlight.calculatorUrl}
             className="inline-block bg-[#E8A0A8] hover:bg-[#D58A92] text-white px-10 py-4 rounded-full font-label uppercase tracking-widest text-sm font-bold transition-all hover:scale-105 shadow-lg shadow-[#E8A0A8]/20"
           >
-            Open {d.calculatorHighlight.calculatorName} →
+            {d.calculatorHighlight.linkText || `Open ${d.calculatorHighlight.calculatorName} →`}
           </Link>
         </section>
 

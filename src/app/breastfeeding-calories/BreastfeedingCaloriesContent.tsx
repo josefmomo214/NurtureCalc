@@ -182,7 +182,7 @@ export default function BreastfeedingCaloriesContent() {
             </p>
             <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
               The result is your estimated total daily calorie need &mdash; not a weight loss target. To understand safe weight loss alongside breastfeeding, see the{" "}
-              <Link href="/safe-weight-loss/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Safe Postpartum Weight Loss Calculator</Link>.
+              <Link href="/safe-weight-loss/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Safe Postpartum Weight Loss Guide</Link>.
             </p>
           </section>
 

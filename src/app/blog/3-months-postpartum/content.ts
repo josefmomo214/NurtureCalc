@@ -32,7 +32,7 @@ export const threeMonthsPostpartumContent = {
     title: "3 Month Postpartum Weight Loss — The Honest Truth",
     p1: "Some mothers have lost a significant amount of weight by three months postpartum. Others have lost very little, or none. Both are completely normal — and neither situation tells you anything about your health, your effort, or your worth.",
     p2: "Breastfeeding burns additional calories and helps some mothers lose weight more quickly — but not all. Sleep deprivation elevates cortisol, which actively promotes fat storage. The hunger hormones leptin and ghrelin are disrupted by broken sleep patterns, making appetite regulation harder than it ever was before. Your body is also prioritising milk production, recovery, and keeping you functional — reshaping itself is lower on the list.",
-    p3: "The honest truth is that three months is too early to worry about 3 month postpartum weight loss. The 6-week clearance appointment that many mothers treat as the green light for restriction is a medical check, not a signal that your body is ready. If you want to understand where you are and set a gentle, realistic target, our <a href='/safe-weight-loss/' class='text-[#E8A0A8] hover:underline'>safe weight loss calculator</a> gives personalised guidance that accounts for breastfeeding. For a deeper look at nutrition in this period, our guide to <a href='/blog/safe-weight-loss-breastfeeding/' class='text-[#E8A0A8] hover:underline'>safe postpartum weight loss</a> covers what the evidence actually supports.",
+    p3: "The honest truth is that three months is too early to worry about 3 month postpartum weight loss. The 6-week clearance appointment that many mothers treat as the green light for restriction is a medical check, not a signal that your body is ready. If you want to understand where you are and review safe rate guidelines, our <a href='/safe-weight-loss/' class='text-[#E8A0A8] hover:underline'>Safe Postpartum Weight Loss Guide</a> provides general orientation that accounts for breastfeeding. For a deeper look at nutrition in this period, our guide to <a href='/blog/safe-weight-loss-breastfeeding/' class='text-[#E8A0A8] hover:underline'>safe postpartum weight loss</a> covers what the evidence actually supports.",
     p4: "What genuinely helps at this stage: eating enough protein to support recovery, staying hydrated, and moving gently. What does not help: under-eating, cutting food groups, or comparing your progress to someone else's three months.",
   },
 
@@ -156,9 +156,9 @@ export const threeMonthsPostpartumContent = {
 
   cta1: {
     headline: "Wondering About Weight Loss at 3 Months?",
-    body: "Our Safe Weight Loss Calculator gives you a personalised weekly target that protects your milk supply and supports your postpartum recovery — no restriction required.",
+    body: "Read our Safe Postpartum Weight Loss Guide for evidence-based guidance on gradual weight management, nutrition, and breastfeeding support.",
     link: "/safe-weight-loss/",
-    button: "Calculate My Safe Rate →",
+    button: "Read the Safe Postpartum Weight Loss Guide →",
   },
 
   cta2: {

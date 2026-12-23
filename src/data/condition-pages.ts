@@ -579,14 +579,14 @@ export const conditionPages: ConditionPage[] = [
   {
     slug: "baby-weight-percentile-premature",
     calculatorUrl: "/baby-weight-percentile/",
-    calculatorName: "Baby Weight Percentile Information",
+    calculatorName: "Baby Weight Percentile Calculator",
     metaTitle:
       "Premature Baby Growth & Corrected Age Information | NurtureCalc",
     metaDescription:
-      "Learn how corrected age is used to evaluate premature baby growth and when to consult your neonatal team. (NurtureCalc calculator temporarily unavailable).",
+      "Learn how corrected age is used to evaluate premature baby growth and when to consult your neonatal team.",
     h1: "Premature Baby Growth and Corrected Age",
     intro:
-      "Evaluating growth in premature babies requires adjusting for gestational age at birth using corrected age, rather than actual age, to avoid misinterpreting normal premature development as faltering growth. Note: NurtureCalc's baby-weight calculator is temporarily unavailable while its reference data and calculations are verified. This guide provides general informational background and encourages consultation with your paediatrician or neonatal follow-up team. Reference standards and guidance can be reviewed directly via the [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards/standards/weight-for-age).",
+      "Evaluating growth in premature babies requires adjusting for gestational age at birth using corrected age, rather than actual age, to avoid misinterpreting normal premature development as faltering growth. This guide provides general informational background and encourages consultation with your paediatrician or neonatal follow-up team. Reference standards and guidance can be reviewed directly via the [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards/standards/weight-for-age).",
     keyPoints: [
       {
         heading: "Corrected age accounts for prematurity",
@@ -606,12 +606,12 @@ export const conditionPages: ConditionPage[] = [
       },
     ],
     whenToUseCalculator:
-      "Because NurtureCalc's interactive calculator is temporarily unavailable during reference verification, growth assessment should be conducted directly with your paediatrician, health visitor, or neonatal nurse using validated clinical charts.",
+      "Because the calculator uses chronological age, premature babies need corrected age and their neonatal or paediatric team for interpretation.",
     customHowToUseHeading: "Discussing growth with your healthcare professional",
-    ctaHeading: "Review baby growth information",
+    ctaHeading: "Use the Baby Weight Percentile Calculator",
     ctaBody:
-      "Our baby weight percentile calculator is temporarily unavailable during reference verification. Read our growth information page or consult your healthcare provider for clinical assessments.",
-    ctaButton: "Read baby growth information →",
+      "Estimate your baby's weight-for-age percentile using official WHO Child Growth Standards. Note that premature babies require corrected age interpretation by your paediatric team.",
+    ctaButton: "Open Baby Weight Percentile Calculator →",
     faqs: [
       {
         q: "How is corrected age calculated for a premature baby?",
@@ -636,14 +636,14 @@ export const conditionPages: ConditionPage[] = [
   {
     slug: "baby-weight-percentile-breastfed",
     calculatorUrl: "/baby-weight-percentile/",
-    calculatorName: "Baby Weight Percentile Information",
+    calculatorName: "Baby Weight Percentile Calculator",
     metaTitle:
       "Breastfed Baby Growth & WHO Standards Information | NurtureCalc",
     metaDescription:
-      "Learn how WHO growth standards account for breastfed infant growth patterns. (NurtureCalc calculator temporarily unavailable).",
+      "Learn how WHO growth standards account for breastfed infant growth patterns.",
     h1: "Breastfed Baby Growth and WHO Standards",
     intro:
-      "Breastfed infants exhibit distinct growth velocity patterns, particularly after the first three months. Note: NurtureCalc's baby-weight calculator is temporarily unavailable while its reference data and calculations are verified. This guide provides general educational background on infant growth standards based on the [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards/standards/weight-for-age).",
+      "Breastfed infants exhibit distinct growth velocity patterns, particularly after the first three months. This guide provides general educational background on infant growth standards based on the [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards/standards/weight-for-age).",
     keyPoints: [
       {
         heading: "WHO growth standards reference population",
@@ -663,12 +663,12 @@ export const conditionPages: ConditionPage[] = [
       },
     ],
     whenToUseCalculator:
-      "Consult your midwife, health visitor, or paediatrician for professional evaluation of your baby's growth curve and feeding pattern.",
+      "Use the calculator to check weight-for-age percentiles, and consult your midwife, health visitor, or paediatrician for professional evaluation of your baby's growth curve and feeding pattern.",
     customHowToUseHeading: "Discussing growth with your healthcare professional",
-    ctaHeading: "Review baby growth information",
+    ctaHeading: "Use the Baby Weight Percentile Calculator",
     ctaBody:
-      "Our baby weight percentile calculator is temporarily unavailable during reference verification. Visit our growth information page or speak with your health visitor for personalised support.",
-    ctaButton: "Read baby growth information →",
+      "Estimate your baby's weight-for-age percentile against international WHO Child Growth Standards from birth up to 52 weeks.",
+    ctaButton: "Open Baby Weight Percentile Calculator →",
     faqs: [
       {
         q: "Why do WHO growth standards differ from older charts?",

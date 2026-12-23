@@ -16,7 +16,7 @@ export const guides: Guide[] = [
     description: "The safe weight loss rate by stage, real breastfeeding calorie needs, and the signs you're eating enough — all in one printable guide.",
     pageCount: 4,
     relatedCalculatorUrl: "/safe-weight-loss/",
-    relatedCalculatorName: "Safe Weight Loss Calculator"
+    relatedCalculatorName: "Safe Postpartum Weight Loss Guide"
   },
   {
     slug: "pelvic-floor-recovery-guide",

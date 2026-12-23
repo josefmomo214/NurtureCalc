@@ -31,7 +31,7 @@ export default function AboutPage() {
   };
 
   const calculators = [
-    { name: "Safe Weight Loss Calculator", standard: "ACOG Postpartum Guidelines", href: "/safe-weight-loss" },
+    { name: "Safe Postpartum Weight Loss Guide", standard: "ACOG Postpartum Guidelines", href: "/safe-weight-loss" },
     { name: "Breastfeeding Calorie Calculator", standard: "Mifflin-St Jeor formula + Academy of Breastfeeding Medicine data", href: "/breastfeeding-calories" },
     { name: "Exercise Timeline", standard: "ACOG Committee Opinion 804 + POGP return-to-exercise guidelines", href: "/exercise-timeline" },
     { name: "Pelvic Floor Estimator", standard: "POGP pelvic floor dysfunction criteria", href: "/pelvic-floor-recovery" },

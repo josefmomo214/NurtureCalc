@@ -103,7 +103,7 @@ export const postpartumBodyChangesContent = {
   ctas: {
     cta1: "Wondering where you are in your pelvic floor recovery? Take our free gentle estimator — it takes less than 2 minutes.",
     cta1Link: "/pelvic-floor-recovery",
-    cta2: "If you are thinking about postpartum weight loss, our free calculator will give you a safe, personalised weekly target that protects your milk supply.",
+    cta2: "If you are thinking about postpartum weight loss, read our Safe Postpartum Weight Loss Guide for evidence-based guidance that protects your milk supply.",
     cta2Link: "/safe-weight-loss"
   },
   sources: [

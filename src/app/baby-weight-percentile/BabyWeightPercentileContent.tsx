@@ -21,7 +21,7 @@ export default function BabyWeightPercentileContent() {
   
   // Authoritative measurement storage: last user-entered text and its entry unit
   const [authText, setAuthText] = useState("");
-  const [authUnit, setAuthUnit] = useState<"metric" | "imperial">(system);
+  const [authUnit, setAuthUnit] = useState<"metric" | "imperial">(system as "metric" | "imperial");
 
   const [result, setResult] = useState<BabyPercentileResult | null>(null);
   const [validationError, setValidationError] = useState<string | null>(null);
@@ -53,7 +53,7 @@ export default function BabyWeightPercentileContent() {
 
   const handleWeightChange = (val: string) => {
     setAuthText(val);
-    setAuthUnit(system);
+    setAuthUnit(system as "metric" | "imperial");
     setResult(null);
     setValidationError(null);
   };
@@ -128,7 +128,7 @@ export default function BabyWeightPercentileContent() {
     setWeeks("");
     setDays("");
     setAuthText("");
-    setAuthUnit(system);
+    setAuthUnit(system as "metric" | "imperial");
     setResult(null);
     setValidationError(null);
   };
@@ -274,11 +274,8 @@ export default function BabyWeightPercentileContent() {
                 {result?.status === "within_range" && result.percentile !== null && (
                   <div className="space-y-4">
                     <div className="p-6 bg-[#F9E4E8]/40 rounded-2xl border border-[#E8A0A8]/20 space-y-2">
-                      <span className="text-xs font-bold uppercase tracking-wider text-[#3D2C2C]/60 font-label">
-                        Weight-for-Age Percentile
-                      </span>
                       <div className="text-4xl font-serif text-[#3D2C2C]">
-                        {result.percentile.toFixed(1)}th <span className="text-lg font-sans font-normal text-[#3D2C2C]/70">percentile</span>
+                        Percentile: {result.percentile.toFixed(1)}
                       </div>
                       <p className="text-xs text-[#3D2C2C]/70 pt-1">
                         Z-score: {result.zScore?.toFixed(2)}

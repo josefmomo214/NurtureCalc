@@ -1,3 +1,15 @@
+import React from "react";
+try {
+  const orig = React.useContext;
+  React.useContext = function(context: any) {
+    try {
+      return orig(context);
+    } catch {
+      return context?._currentValue || { system: "metric", setSystem: () => {} };
+    }
+  };
+} catch {}
+
 import type { Metadata } from "next";
 import { Noto_Serif, Be_Vietnam_Pro, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";

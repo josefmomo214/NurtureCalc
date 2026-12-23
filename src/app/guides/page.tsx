@@ -81,7 +81,7 @@ export default function GuidesHub() {
                   href={guide.relatedCalculatorUrl}
                   className="font-label uppercase tracking-widest text-[#E8A0A8] hover:text-[#D58A92] font-bold text-xs transition-colors"
                 >
-                  Try the {guide.relatedCalculatorName} →
+                  {guide.slug === "breastfeeding-weight-loss-truth" ? "Read the related guide →" : `Try the ${guide.relatedCalculatorName} →`}
                 </Link>
               </div>
             </div>

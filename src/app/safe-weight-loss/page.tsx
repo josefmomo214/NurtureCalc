@@ -3,13 +3,13 @@ import SafeWeightLossContent from './SafeWeightLossContent';
 
 export const metadata: Metadata = {
   title: 'Safe Postpartum Weight Loss Guide & Information | NurtureCalc',
-  description: 'Read about safe postpartum weight loss, breastfeeding calorie needs, and recovery timelines. Weight loss calculators are temporarily unavailable while evidence is verified.',
+  description: 'A practical guide to gradual postpartum weight loss, breastfeeding considerations, safe rates of change, and when to seek support.',
   alternates: {
     canonical: '/safe-weight-loss',
   },
   openGraph: {
     title: 'Safe Postpartum Weight Loss Guide & Information | NurtureCalc',
-    description: 'Read about safe postpartum weight loss, breastfeeding calorie needs, and recovery timelines. Weight loss calculators are temporarily unavailable while evidence is verified.',
+    description: 'A practical guide to gradual postpartum weight loss, breastfeeding considerations, safe rates of change, and when to seek support.',
     url: 'https://nurturecalc.com/safe-weight-loss',
     type: 'website',
   },

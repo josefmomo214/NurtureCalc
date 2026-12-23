@@ -21,7 +21,7 @@ export default function SafeWeightLossContent() {
             Safe Postpartum Weight Loss <span className="text-[#E8A0A8] italic">Guide</span>
           </h1>
           <p className="text-[#3D2C2C]/70 text-lg leading-relaxed">
-            Read evidence-based guidance on safe postpartum weight management, nutrition, and recovery. This page provides clinical guidance and general information, not an individual weight-loss prescription.
+            A practical guide to gradual postpartum weight changes, breastfeeding considerations, and when to seek support. This page provides general information, not an individual weight-loss prescription.
           </p>
         </header>
 
@@ -52,12 +52,12 @@ export default function SafeWeightLossContent() {
         </section>
 
         <section className="space-y-4">
-          <h2 className="text-2xl font-serif text-[#3D2C2C]">How the calculator works</h2>
+          <h2 className="text-2xl font-serif text-[#3D2C2C]">How to use the rate table</h2>
           <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
-            The calculator takes your current weight, weeks postpartum, and breastfeeding status as inputs. It applies the safe rate thresholds above — adjusted for your specific stage — and returns a maximum recommended weekly loss rate.
+            Use the table below as general orientation only. Your stage postpartum and whether you are breastfeeding both matter, and your own recovery, medical history and baby&apos;s feeding needs matter more than any single number.
           </p>
           <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
-            It does not create a calorie deficit plan. For calorie guidance, see the{" "}
+            For calorie guidance, see the{" "}
             <Link href="/breastfeeding-calories/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Breastfeeding Calorie Calculator</Link>.
           </p>
         </section>

@@ -3,9 +3,9 @@ import Link from "next/link";
 const calculators = [
   {
     name: "Safe Postpartum Weight Loss Guide",
-    description: "Read evidence-based guidance on safe postpartum weight management and nutrition.",
+    description: "Understand gradual postpartum weight changes, breastfeeding considerations, and when to seek support.",
     href: "/safe-weight-loss",
-    linkText: "Read Guide →",
+    linkText: "Read the Guide →",
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
@@ -62,7 +62,7 @@ export default function CalculatorGrid() {
   return (
     <section id="calculators" className="py-24 px-6 md:px-12 bg-[#FFFDF9]">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-serif text-[#3D2C2C] text-center mb-12">Postpartum Health Calculators</h2>
+        <h2 className="text-3xl md:text-4xl font-serif text-[#3D2C2C] text-center mb-12">Postpartum Calculators & Guides</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {calculators.map((calc) => {
             return (

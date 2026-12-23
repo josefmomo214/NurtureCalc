@@ -13,6 +13,7 @@ export interface WeekPage {
     calculatorName: string;
     calculatorUrl: string;
     reason: string;
+    linkText?: string;
   };
   faqs: { q: string; a: string }[];
   breadcrumbLabel: string;
@@ -266,10 +267,11 @@ export const weekPages: WeekPage[] = [
       "Pain during urination (possible infection)",
     ],
     calculatorHighlight: {
-      calculatorName: "Safe Postpartum Weight Loss Calculator",
+      calculatorName: "Safe Postpartum Weight Loss Guide",
       calculatorUrl: "/safe-weight-loss/",
+      linkText: "Read the Safe Postpartum Weight Loss Guide →",
       reason:
-        "While intentional weight loss should generally wait until after your 6-week checkup, understanding safe rates now helps you plan appropriately once cleared.",
+        "While intentional weight loss should generally wait until after your 6-week checkup, understanding safe postpartum nutrition and recovery principles helps you prepare appropriately once cleared.",
     },
     faqs: [
       {
@@ -801,10 +803,11 @@ export const weekPages: WeekPage[] = [
       "A sense that something isn't right, even without being able to name it specifically",
     ],
     calculatorHighlight: {
-      calculatorName: "Safe Postpartum Weight Loss Calculator",
+      calculatorName: "Safe Postpartum Weight Loss Guide",
       calculatorUrl: "/safe-weight-loss/",
+      linkText: "Read the Safe Postpartum Weight Loss Guide →",
       reason:
-        "By 12 weeks, many mothers are cleared to think about weight loss more intentionally. Find a safe, personalised rate that supports both your goals and ongoing recovery.",
+        "By 12 weeks, many mothers are cleared to think about weight loss more intentionally. Review general guidance on safe postpartum rates, nutrition, and when to seek professional support.",
     },
     faqs: [
       {
