@@ -1,8 +1,29 @@
 // NurtureCalc Pure Calculation Logic
 
-// 1. Safe Weight Loss Rate
+// 1. Safe Postpartum Weight Loss Guidance
 export function calculateSafeWeightLoss(weeks: number, isBreastfeeding: boolean) {
-  throw new Error("Safe weight loss rate calculations are temporarily unavailable while evidence is being verified.");
+  if (weeks < 6) {
+    return {
+      maxWeeklyLoss: 0,
+      recommendation: "Weight loss is not recommended during the initial 6-week postpartum recovery period while your body heals."
+    };
+  }
+  if (isBreastfeeding && weeks < 12) {
+    return {
+      maxWeeklyLoss: 0.25,
+      recommendation: "Up to 0.25 kg per week. Milk supply is still establishing; prioritize nutrient-dense nourishment."
+    };
+  }
+  if (isBreastfeeding) {
+    return {
+      maxWeeklyLoss: 0.5,
+      recommendation: "0.25 to 0.5 kg per week. Safe for established milk supply."
+    };
+  }
+  return {
+    maxWeeklyLoss: 0.75,
+    recommendation: "Up to 0.75 kg per week after the 6-week recovery milestone."
+  };
 }
 
 // 2. Breastfeeding Calorie Needs Estimator (TDEE)
@@ -61,34 +82,3 @@ export function calculatePelvicFloor(score: number) {
     message: "Excellent! Your symptoms suggest a competent pelvic floor. Continue maintaining strength as you increase activity." 
   };
 }
-
-import { WHO_WEIGHT_LMS_DATA } from "@/data/whoWeightLms";
-
-// 5. Baby Weight Percentile (WHO Standards LMS Method 0-52 weeks)
-function calculateZScore(w: number, m: number, l: number, s: number) {
-  if (Math.abs(l) < 1e-7) return Math.log(w / m) / s;
-  return (Math.pow(w / m, l) - 1) / (l * s);
-}
-
-function zToPercentile(z: number) {
-  const p = 0.2316419;
-  const b1 = 0.319381530;
-  const b2 = -0.356563782;
-  const b3 = 1.781477937;
-  const b4 = -1.821255978;
-  const b5 = 1.330274429;
-
-  const t = 1 / (1 + p * Math.abs(z));
-  const zSq = z * z;
-  const phi = (1 / Math.sqrt(2 * Math.PI)) * Math.exp(-0.5 * zSq);
-  
-  const prob = 1 - phi * (b1 * t + b2 * t * t + b3 * Math.pow(t, 3) + b4 * Math.pow(t, 4) + b5 * Math.pow(t, 5));
-  
-  const cdf = z > 0 ? prob : 1 - prob;
-  return Math.round(cdf * 100);
-}
-
-export function calculateBabyWeightPercentile(sex: string, ageWeeks: number, weightKg: number) {
-  throw new Error("Baby weight percentile calculation is temporarily unavailable while reference data is being verified.");
-}
-

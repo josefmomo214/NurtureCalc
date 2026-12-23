@@ -18,31 +18,54 @@ export default function BabyWeightPercentileContent() {
   const [sex, setSex] = useState<"boy" | "girl">("boy");
   const [weeks, setWeeks] = useState("");
   const [days, setDays] = useState("");
-  const [weight, setWeight] = useState("");
+  
+  // Authoritative measurement storage: last user-entered text and its entry unit
+  const [authText, setAuthText] = useState("");
+  const [authUnit, setAuthUnit] = useState<"metric" | "imperial">(system);
 
   const [result, setResult] = useState<BabyPercentileResult | null>(null);
   const [validationError, setValidationError] = useState<string | null>(null);
 
-  // Handle unit conversion when system changes
+  // Clear results whenever the selected unit changes
   useEffect(() => {
     if (prevSystem !== system) {
-      if (weight.trim() !== "") {
-        const num = parseFloat(weight);
-        if (!isNaN(num)) {
-          if (system === "imperial" && prevSystem === "metric") {
-            setWeight((num * 2.20462262).toFixed(2).replace(/\.00$/, ""));
-          } else if (system === "metric" && prevSystem === "imperial") {
-            setWeight((num / 2.20462262).toFixed(2).replace(/\.00$/, ""));
-          }
-        }
-      }
+      setResult(null);
+      setValidationError(null);
       setPrevSystem(system);
     }
-  }, [system, prevSystem, weight]);
+  }, [system, prevSystem]);
 
-  // Clear stale results on any input change
-  const handleInputChange = (setter: (val: string) => void, val: string) => {
-    setter(val);
+  // Derive displayed weight value for the current system from authoritative measurement
+  const getDisplayWeight = () => {
+    if (!authText || authText.trim() === "") return "";
+    if (authUnit === system) return authText;
+    const num = parseFloat(authText);
+    if (isNaN(num)) return authText;
+    if (system === "imperial" && authUnit === "metric") {
+      // kg -> lbs: 1 lb = 0.45359237 kg => lbs = kg / 0.45359237
+      return (num / 0.45359237).toString();
+    } else if (system === "metric" && authUnit === "imperial") {
+      // lbs -> kg: kg = lbs * 0.45359237
+      return (num * 0.45359237).toString();
+    }
+    return authText;
+  };
+
+  const handleWeightChange = (val: string) => {
+    setAuthText(val);
+    setAuthUnit(system);
+    setResult(null);
+    setValidationError(null);
+  };
+
+  const handleWeeksChange = (val: string) => {
+    setWeeks(val);
+    setResult(null);
+    setValidationError(null);
+  };
+
+  const handleDaysChange = (val: string) => {
+    setDays(val);
     setResult(null);
     setValidationError(null);
   };
@@ -58,13 +81,11 @@ export default function BabyWeightPercentileContent() {
     setResult(null);
     setValidationError(null);
 
-    // Explicit validation
-    if (weeks.trim() === "" || days.trim() === "" || weight.trim() === "") {
+    if (weeks.trim() === "" || days.trim() === "" || authText.trim() === "") {
       setValidationError("Please fill in all fields (weeks, days, and weight).");
       return;
     }
 
-    // Check for whole numbers using regex
     if (!/^\d+$/.test(weeks.trim()) || !/^\d+$/.test(days.trim())) {
       setValidationError("Age in weeks and days must be whole numbers.");
       return;
@@ -85,14 +106,14 @@ export default function BabyWeightPercentileContent() {
       return;
     }
 
-    const weightNum = parseFloat(weight.trim());
+    const weightNum = parseFloat(authText.trim());
     if (isNaN(weightNum) || !isFinite(weightNum) || weightNum <= 0) {
       setValidationError("Please enter a valid positive weight greater than zero.");
       return;
     }
 
-    // Convert weight to kg if imperial
-    const weightKg = system === "imperial" ? weightNum / 2.20462262 : weightNum;
+    // Calculate kilograms from authoritative value using exact conversion: 1 lb = 0.45359237 kg
+    const weightKg = authUnit === "imperial" ? weightNum * 0.45359237 : weightNum;
 
     const calcResult = calculateBabyWeightPercentile({
       ageDays,
@@ -106,7 +127,8 @@ export default function BabyWeightPercentileContent() {
   const handleReset = () => {
     setWeeks("");
     setDays("");
-    setWeight("");
+    setAuthText("");
+    setAuthUnit(system);
     setResult(null);
     setValidationError(null);
   };
@@ -179,9 +201,9 @@ export default function BabyWeightPercentileContent() {
                     min="0"
                     max="52"
                     step="1"
-                    placeholder="e.g. 12"
+                    placeholder="e.g. 0"
                     value={weeks}
-                    onChange={(e) => handleInputChange(setWeeks, e.target.value)}
+                    onChange={(e) => handleWeeksChange(e.target.value)}
                   />
                   <span className="text-xs text-[#6B6B6B] mt-1 block">0 to 52 weeks</span>
                 </div>
@@ -195,9 +217,9 @@ export default function BabyWeightPercentileContent() {
                     min="0"
                     max="6"
                     step="1"
-                    placeholder="e.g. 3"
+                    placeholder="e.g. 0"
                     value={days}
-                    onChange={(e) => handleInputChange(setDays, e.target.value)}
+                    onChange={(e) => handleDaysChange(e.target.value)}
                   />
                   <span className="text-xs text-[#6B6B6B] mt-1 block">0 to 6 days</span>
                 </div>
@@ -212,9 +234,9 @@ export default function BabyWeightPercentileContent() {
                   type="number"
                   step="any"
                   min="0.1"
-                  placeholder={system === "imperial" ? "e.g. 12.5" : "e.g. 5.6"}
-                  value={weight}
-                  onChange={(e) => handleInputChange(setWeight, e.target.value)}
+                  placeholder={system === "imperial" ? "e.g. 7.37" : "e.g. 3.3464"}
+                  value={getDisplayWeight()}
+                  onChange={(e) => handleWeightChange(e.target.value)}
                 />
                 <span className="text-xs text-[#6B6B6B] mt-1 block">
                   {system === "imperial" ? "Enter weight in pounds (lbs)" : "Enter weight in kilograms (kg)"}

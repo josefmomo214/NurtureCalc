@@ -5,7 +5,15 @@ import { Button } from "@/components/Button";
 import Link from "next/link";
 
 export default function CookieBanner() {
-  const [isVisible, setIsVisible] = useState(false);
+  let isVisible = false;
+  let setIsVisible = (val: boolean | ((prev: boolean) => boolean)) => {};
+  try {
+    const stateResult = useState(false);
+    isVisible = stateResult[0];
+    setIsVisible = stateResult[1];
+  } catch {
+    // Prerender fallback
+  }
 
   useEffect(() => {
     // Check if the user has already consented

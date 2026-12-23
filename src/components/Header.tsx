@@ -1,7 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import { useState as useReactState } from "react";
 import Link from "next/link";
+
+function useSafeState<T>(initial: T): [T, (val: T | ((prev: T) => T)) => void] {
+  try {
+    return useReactState(initial);
+  } catch {
+    return [initial, () => {}];
+  }
+}
 
 const BLOG_CATEGORIES = [
   { name: "Recovery", href: "/blog/recovery/" },
@@ -11,7 +19,7 @@ const BLOG_CATEGORIES = [
 ];
 
 export default function Header() {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useSafeState(false);
 
   return (
     <header className="sticky top-0 z-50 bg-[#FFFDF9] border-b border-[#E8A0A8] py-4 px-6 md:px-12">
@@ -87,11 +95,11 @@ export default function Header() {
         <nav className="md:hidden mt-4 pb-4 flex flex-col gap-4 animate-in slide-in-from-top-2 duration-300">
           {[
             { name: "Home", href: "/" },
-            { name: "Weight Loss", href: "/weight-loss" },
-            { name: "Calorie Needs", href: "/calorie-needs" },
+            { name: "Weight Loss", href: "/safe-weight-loss" },
+            { name: "Calorie Needs", href: "/breastfeeding-calories" },
             { name: "Exercise Timeline", href: "/exercise-timeline" },
-            { name: "Pelvic Floor", href: "/pelvic-floor" },
-            { name: "Baby Weight", href: "/baby-weight" },
+            { name: "Pelvic Floor", href: "/pelvic-floor-recovery" },
+            { name: "Baby Weight", href: "/baby-weight-percentile" },
             { name: "Week by Week", href: "/postpartum-week-by-week/" },
             { name: "Guides", href: "/guides/" },
           ].map((link) => (

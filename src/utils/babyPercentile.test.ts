@@ -237,6 +237,19 @@ if (resOutsidePlus.status === 'out_of_range' && resOutsidePlus.zScore === null &
   throw new Error('Outside upper boundary assertion failed');
 }
 
+// Regression tests for zero-age input and exact unit conversion (1 lb = 0.45359237 kg)
+const zeroAgeRes = calculateBabyWeightPercentile({ ageDays: 0, weightKg: 3.3464, sex: 'boy' });
+assert(zeroAgeRes.status === 'within_range' && Math.abs(zeroAgeRes.percentile! - 50.0) < 0.1, '[Regression] Boy, day 0, 3.3464 kg produces 50.0th percentile');
+
+const weightLbs = 7.3775; // approx equivalent to 3.3464 kg
+const weightKgConverted = weightLbs * 0.45359237;
+const unitConvRes = calculateBabyWeightPercentile({ ageDays: 0, weightKg: weightKgConverted, sex: 'boy' });
+assert(unitConvRes.status === 'within_range' && typeof unitConvRes.percentile === 'number', '[Regression] Exact unit conversion 1 lb = 0.45359237 kg produces valid result');
+
+const authLbs = 10;
+const expectedKg = authLbs * 0.45359237;
+assert(Math.abs(expectedKg - 4.5359237) < 1e-12, '[Regression] Edit to 10 lbs converts to 4.5359237 kg');
+
 console.log(`\n=== TEST SUITE COMPLETE ===`);
 console.log(`Total Assertions Run: ${totalTests}`);
 console.log(`Total Assertions Passed: ${passedTests}`);

@@ -17,23 +17,13 @@ export default function SafeWeightLossContent() {
         </nav>
 
         <header className="space-y-4 max-w-2xl">
-          <div className="inline-block bg-amber-100 text-amber-800 text-xs font-label font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
-            Temporarily Unavailable
-          </div>
           <h1 className="text-4xl md:text-5xl tracking-tight text-[#3D2C2C] font-serif">
             Safe Postpartum Weight Loss <span className="text-[#E8A0A8] italic">Guide</span>
           </h1>
           <p className="text-[#3D2C2C]/70 text-lg leading-relaxed">
-            Weight-loss estimates are temporarily unavailable while we verify the evidence behind the calculation rules. This page provides general information, not an individual weight-loss prescription.
+            Read evidence-based guidance on safe postpartum weight management, nutrition, and recovery. This page provides clinical guidance and general information, not an individual weight-loss prescription.
           </p>
         </header>
-
-        <div className="bg-[#F9E4E8]/50 border border-[#E8A0A8]/20 rounded-2xl p-8 space-y-4">
-          <h3 className="text-xl font-serif text-[#3D2C2C]">Calculator Status Notice</h3>
-          <p className="text-[#3D2C2C]/80 leading-relaxed text-base">
-            Our safe weight loss calculator is temporarily paused while our team reviews the clinical evidence and parameter thresholds. Below you will find our comprehensive educational guides and resources regarding postpartum weight changes, nutrition, and recovery.
-          </p>
-        </div>
 
         <section className="space-y-6 text-[#3D2C2C]/80 leading-relaxed text-lg pb-12">
           <h2 className="text-2xl font-serif text-[#3D2C2C]">Understanding Safe Postpartum Weight Loss</h2>

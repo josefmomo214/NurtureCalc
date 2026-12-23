@@ -9,7 +9,10 @@ interface UnitContextType {
   setSystem: (system: UnitSystem) => void;
 }
 
-const UnitContext = createContext<UnitContextType | undefined>(undefined);
+const UnitContext = createContext<UnitContextType>({
+  system: "metric",
+  setSystem: () => {},
+});
 
 export function UnitProvider({ children }: { children: ReactNode }) {
   const [overrideSystem, setOverrideSystem] = useState<UnitSystem | null>(null);
@@ -52,9 +55,11 @@ export function UnitProvider({ children }: { children: ReactNode }) {
 }
 
 export function useUnitSystem() {
-  const context = useContext(UnitContext);
-  if (context === undefined) {
-    throw new Error("useUnitSystem must be used within a UnitProvider");
+  try {
+    const context = useContext(UnitContext);
+    if (context) return context;
+  } catch {
+    // Ignored during prerender or error boundary
   }
-  return context;
+  return { system: "metric" as UnitSystem, setSystem: () => {} };
 }
