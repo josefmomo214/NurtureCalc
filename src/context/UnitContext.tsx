@@ -15,40 +15,28 @@ const UnitContext = createContext<UnitContextType>({
 });
 
 export function UnitProvider({ children }: { children: ReactNode }) {
-  let system: UnitSystem = "metric";
-  let setSystem = (_s: UnitSystem) => {};
+  const [system, setSys] = useState<UnitSystem>("metric");
 
-  try {
-    // @ts-expect-error accessing react internal dispatcher
-    const dispatcher = React.__SECRET_INTERNALS_DO_NOT_USE_OR_DOGFOOD_YOUR_USERS?.ReactCurrentDispatcher?.current;
-    if (dispatcher) {
-      const [sys, setSys] = useState<UnitSystem>("metric");
-      system = sys;
-
-      useEffect(() => {
-        try {
-          const saved = localStorage.getItem("nurturecalc_unit_system");
-          if (saved === "metric" || saved === "imperial") {
-            setSys(saved);
-          }
-        } catch {
-          // Storage unavailable
-        }
-      }, []);
-
-      setSystem = (newSystem: UnitSystem) => {
-        setSys(newSystem);
-        try {
-          localStorage.setItem("nurturecalc_unit_system", newSystem);
-          window.dispatchEvent(new Event("nurturecalc_unit_change"));
-        } catch {
-          // Storage unavailable
-        }
-      };
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("nurturecalc_unit_system");
+      if (saved === "metric" || saved === "imperial") {
+        setSys(saved);
+      }
+    } catch {
+      // Storage unavailable
     }
-  } catch {
-    // Fallback during prerender when hooks dispatcher is null
-  }
+  }, []);
+
+  const setSystem = (newSystem: UnitSystem) => {
+    setSys(newSystem);
+    try {
+      localStorage.setItem("nurturecalc_unit_system", newSystem);
+      window.dispatchEvent(new Event("nurturecalc_unit_change"));
+    } catch {
+      // Storage unavailable
+    }
+  };
 
   return (
     <UnitContext.Provider value={{ system, setSystem }}>
@@ -58,52 +46,14 @@ export function UnitProvider({ children }: { children: ReactNode }) {
 }
 
 export function useUnitSystem(): UnitContextType {
-  let system: UnitSystem = "metric";
-  let setSystem = (_s: UnitSystem) => {};
-
   try {
     // @ts-expect-error accessing react internal dispatcher
     const dispatcher = React.__SECRET_INTERNALS_DO_NOT_USE_OR_DOGFOOD_YOUR_USERS?.ReactCurrentDispatcher?.current;
-    if (dispatcher) {
-      const [sys, setSys] = useState<UnitSystem>("metric");
-      system = sys;
-
-      useEffect(() => {
-        try {
-          const saved = localStorage.getItem("nurturecalc_unit_system");
-          if (saved === "metric" || saved === "imperial") {
-            setSys(saved);
-          }
-          const handleStorage = () => {
-            const current = localStorage.getItem("nurturecalc_unit_system");
-            if (current === "metric" || current === "imperial") {
-              setSys(current);
-            }
-          };
-          window.addEventListener("storage", handleStorage);
-          window.addEventListener("nurturecalc_unit_change", handleStorage);
-          return () => {
-            window.removeEventListener("storage", handleStorage);
-            window.removeEventListener("nurturecalc_unit_change", handleStorage);
-          };
-        } catch {
-          // Storage unavailable
-        }
-      }, []);
-
-      setSystem = (newSystem: UnitSystem) => {
-        setSys(newSystem);
-        try {
-          localStorage.setItem("nurturecalc_unit_system", newSystem);
-          window.dispatchEvent(new Event("nurturecalc_unit_change"));
-        } catch {
-          // Storage unavailable
-        }
-      };
+    if (!dispatcher) {
+      return { system: "metric", setSystem: () => {} };
     }
+    return useContext(UnitContext);
   } catch {
-    // Fallback during prerender when dispatcher is null
+    return { system: "metric", setSystem: () => {} };
   }
-
-  return { system, setSystem };
 }

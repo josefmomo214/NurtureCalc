@@ -11,6 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
       "Postpartum Fitness Articles — Safe Return to Exercise After Birth | NurtureCalc",
     description:
       "Evidence-based guides to rebuilding fitness safely after birth — return-to-exercise timelines, strength training, and postpartum core rehabilitation.",
+    robots: { index: false, follow: true },
     alternates: {
       canonical: "/blog/fitness",
     },

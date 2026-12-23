@@ -10,6 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: "Postpartum Recovery Articles — Honest Guides for New Mothers | NurtureCalc",
     description:
       "Science-based guides to postpartum recovery — C-section healing, pelvic floor, hair loss, body changes, mental health and more. Written for real mothers.",
+    robots: { index: false, follow: true },
     alternates: {
       canonical: "/blog/recovery",
     },

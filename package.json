@@ -6,7 +6,8 @@
   "main": "server.js",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --debug-prerender",
+    "lint": "tsc --noEmit",
     "start": "node server.js",
     "test:baby-percentile": "npx tsx src/utils/babyPercentile.test.ts"
   },

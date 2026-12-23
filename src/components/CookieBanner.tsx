@@ -6,30 +6,38 @@ import Link from "next/link";
 
 export default function CookieBanner() {
   let isVisible = false;
-  let setIsVisible = (val: boolean | ((prev: boolean) => boolean)) => {};
+  let setIsVisible = (_val: boolean | ((prev: boolean) => boolean)) => {};
+
   try {
-    const stateResult = useState(false);
-    isVisible = stateResult[0];
-    setIsVisible = stateResult[1];
+    const [vis, setVis] = useState(false);
+    isVisible = vis;
+    setIsVisible = setVis;
+
+    useEffect(() => {
+      try {
+        const consent = localStorage.getItem("nurturecalc_cookie_consent");
+        if (!consent) {
+          setVis(true);
+        }
+      } catch {
+        // Storage unavailable
+      }
+    }, []);
   } catch {
-    // Prerender fallback
+    // Prerender fallback when hooks dispatcher is null
   }
 
-  useEffect(() => {
-    // Check if the user has already consented
-    const consent = localStorage.getItem("nurturecalc_cookie_consent");
-    if (!consent) {
-      setIsVisible(true);
-    }
-  }, []);
-
   const handleAccept = () => {
-    localStorage.setItem("nurturecalc_cookie_consent", "accepted");
+    try {
+      localStorage.setItem("nurturecalc_cookie_consent", "accepted");
+    } catch {}
     setIsVisible(false);
   };
 
   const handleDecline = () => {
-    localStorage.setItem("nurturecalc_cookie_consent", "declined");
+    try {
+      localStorage.setItem("nurturecalc_cookie_consent", "declined");
+    } catch {}
     setIsVisible(false);
   };
 

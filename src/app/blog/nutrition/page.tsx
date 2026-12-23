@@ -11,6 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
       "Postpartum Nutrition Articles — Breastfeeding, Calories & Recovery Eating | NurtureCalc",
     description:
       "Practical nutrition guides for new mothers — breastfeeding calorie needs, safe weight loss, meal prep, milk supply and postpartum eating. Grounded in clinical guidelines.",
+    robots: { index: false, follow: true },
     alternates: {
       canonical: "/blog/nutrition",
     },

@@ -10,6 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: "Baby Health Articles — Growth, Sleep and Development | NurtureCalc",
     description:
       "Clear, reassuring guides to baby growth charts, growth spurts, sleep schedules and newborn development in the first year. Based on WHO standards.",
+    robots: { index: false, follow: true },
     alternates: {
       canonical: "/blog/baby-health",
     },
