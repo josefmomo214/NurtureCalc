@@ -11,9 +11,9 @@ export interface Guide {
 export const guides: Guide[] = [
   {
     slug: "breastfeeding-weight-loss-truth",
-    title: "The Breastfeeding Weight Loss Truth",
+    title: "Breastfeeding and Gradual Postpartum Weight Loss",
     filename: "breastfeeding-weight-loss-truth.pdf",
-    description: "The safe weight loss rate by stage, real breastfeeding calorie needs, and the signs you're eating enough — all in one printable guide.",
+    description: "How gradual postpartum weight change works while breastfeeding, why eating enough matters for milk supply, and the signs to discuss with your midwife or doctor.",
     pageCount: 4,
     relatedCalculatorUrl: "/safe-weight-loss/",
     relatedCalculatorName: "Safe Postpartum Weight Loss Guide"

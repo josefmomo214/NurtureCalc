@@ -8,6 +8,7 @@ export function generateMetadata(): Metadata {
   return {
     title: `${page.metaTitle} | NurtureCalc`,
     description: page.metaDescription,
+    robots: { index: false, follow: true },
     alternates: { canonical: `/${page.slug}` },
     openGraph: {
       title: `${page.metaTitle} | NurtureCalc`,

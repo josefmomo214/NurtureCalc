@@ -1,6 +1,5 @@
 import { MetadataRoute } from 'next';
 import { blogPosts } from '@/lib/blog-posts';
-import { conditionPages } from '@/data/condition-pages';
 import { weekPages } from '@/data/week-pages';
 
 export const dynamic = 'force-static';
@@ -24,10 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog',
     '/guides',
     '/postpartum-week-by-week',
-    '/blog/baby-health',
-    '/blog/fitness',
-    '/blog/nutrition',
-    '/blog/recovery',
   ].map((route) => ({
     url: route === '' ? `${baseUrl}/` : `${baseUrl}${route}`,
     changeFrequency: 'weekly' as const,
@@ -36,12 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogRoutes = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    changeFrequency: 'weekly' as const,
-    priority: 0.8,
-  }));
-
-  const conditionRoutes = conditionPages.map((page) => ({
-    url: `${baseUrl}/${page.slug}`,
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   }));
@@ -55,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Combine and deduplicate by URL
   const allRoutesMap = new Map<string, MetadataRoute.Sitemap[0]>();
 
-  for (const r of [...staticRoutes, ...blogRoutes, ...conditionRoutes, ...weekRoutes]) {
+  for (const r of [...staticRoutes, ...blogRoutes, ...weekRoutes]) {
     allRoutesMap.set(r.url, r);
   }
 
