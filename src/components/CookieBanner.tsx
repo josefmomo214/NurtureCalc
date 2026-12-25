@@ -4,6 +4,16 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/Button";
 import Link from "next/link";
 
+function loadAdSenseScript() {
+  if (typeof window === "undefined") return;
+  if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3710437974251848";
+  script.crossOrigin = "anonymous";
+  document.head.appendChild(script);
+}
+
 export default function CookieBanner() {
   let isVisible = false;
   let setIsVisible = (_val: boolean | ((prev: boolean) => boolean)) => {};
@@ -16,9 +26,22 @@ export default function CookieBanner() {
     useEffect(() => {
       try {
         const consent = localStorage.getItem("nurturecalc_cookie_consent");
-        if (!consent) {
+        if (consent === "accepted") {
+          loadAdSenseScript();
+          setVis(false);
+        } else if (!consent) {
           setVis(true);
+        } else {
+          setVis(false);
         }
+
+        const handleReset = () => {
+          setVis(true);
+        };
+        window.addEventListener("nurturecalc_cookie_reset", handleReset);
+        return () => {
+          window.removeEventListener("nurturecalc_cookie_reset", handleReset);
+        };
       } catch {
         // Storage unavailable
       }
@@ -30,6 +53,7 @@ export default function CookieBanner() {
   const handleAccept = () => {
     try {
       localStorage.setItem("nurturecalc_cookie_consent", "accepted");
+      loadAdSenseScript();
     } catch {}
     setIsVisible(false);
   };
@@ -48,7 +72,7 @@ export default function CookieBanner() {
       <div className="max-w-7xl mx-auto bg-white/95 backdrop-blur-md border border-[#E8A0A8]/20 shadow-[0_-10px_40px_rgba(232,160,168,0.15)] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-12 text-[#3D2C2C]">
         <div className="flex-1 space-y-2 text-center md:text-left">
           <p className="text-sm md:text-base leading-relaxed">
-            We use cookies to personalise content and ads, and to analyse our traffic. By clicking Accept you consent to our use of cookies. Read our <Link href="/privacy-policy" className="underline hover:text-[#E8A0A8] transition-colors">Privacy Policy</Link> to learn more.
+            We use cookies for advertising through Google AdSense, only if you accept. Declining keeps the calculators and guides fully available and loads no advertising script. Read our <Link href="/privacy-policy/" className="underline hover:text-[#E8A0A8] transition-colors">Privacy Policy</Link> to learn more.
           </p>
         </div>
 

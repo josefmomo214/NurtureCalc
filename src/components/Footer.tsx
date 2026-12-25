@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 
 const BLOG_CATEGORY_LINKS = [
   { label: "Recovery", href: "/blog/recovery/" },
@@ -18,7 +19,7 @@ export default function Footer() {
           </Link>
 
           {/* Links */}
-          <nav className="flex flex-wrap justify-center gap-8 md:gap-12">
+          <nav className="flex flex-wrap justify-center gap-8 md:gap-12 items-center">
             {[
               { label: "Privacy Policy", href: "/privacy-policy" },
               { label: "Terms of Use", href: "/terms-of-use/" },
@@ -37,6 +38,7 @@ export default function Footer() {
                 {link.label}
               </Link>
             ))}
+            <CookieSettingsButton />
           </nav>
         </div>
 
