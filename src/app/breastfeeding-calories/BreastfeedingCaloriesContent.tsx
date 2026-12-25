@@ -271,6 +271,22 @@ export default function BreastfeedingCaloriesContent() {
             </p>
           </section>
 
+          <section className="max-w-3xl space-y-4">
+            <h2 className="text-2xl font-serif text-[#3D2C2C]">Method, Worked Example and Limits</h2>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Method: this estimator uses the Mifflin-St Jeor equation for women &mdash; BMR = (10 &times; weight in kg) + (6.25 &times; height in cm) &minus; (5 &times; age in years) &minus; 161 &mdash; multiplied by your activity factor (1.2 sedentary, 1.375 light, 1.55 moderate), then adds 500 kcal/day for exclusive breastfeeding or 300 kcal/day for partial breastfeeding.
+            </p>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Worked example: a 32-year-old mother weighing 70 kg and 165 cm tall, with light activity and exclusive breastfeeding, has an estimated BMR of about 1,410 kcal/day. Multiplied by 1.375 that is about 1,939 kcal/day, plus the 500 kcal breastfeeding addition gives about 2,439 kcal/day &mdash; the figure the calculator shows for those inputs.
+            </p>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Limits: this is an estimate, not a prescription. It does not account for twins or tandem feeding, milk volume, body composition, medication, thyroid or metabolic conditions, or recovery complications. Needs change as feeding patterns change. If you are losing weight quickly, your milk supply drops, or you feel unwell, discuss your intake with your midwife, health visitor or doctor rather than following a calculator figure.
+            </p>
+            <p className="text-sm text-[#3D2C2C]/70 pt-2">
+              Published by the NurtureCalc Editorial Team. Last reviewed: 25 December 2026. This page is general educational information, not medical advice, and is not reviewed by a clinician. See our <Link href="/medical-disclaimer/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Medical Disclaimer</Link>.
+            </p>
+          </section>
+
           <section className="max-w-3xl space-y-4 pb-12">
             <h2 className="text-2xl font-serif text-[#3D2C2C]">Frequently asked questions</h2>
             <div className="space-y-3">

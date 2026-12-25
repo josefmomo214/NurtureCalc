@@ -289,6 +289,22 @@ export default function ExerciseTimelineContent() {
             </p>
           </section>
 
+          <section className="max-w-3xl space-y-4">
+            <h2 className="text-2xl font-serif text-[#3D2C2C]">How This Tool Decides, and Its Limits</h2>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Method: this tool is a simple rule-based guide, not a medical assessment. It combines your delivery type, weeks since birth and whether you report symptoms such as leaking or heaviness. Reporting symptoms always returns &apos;Not yet ready&apos; with a recommendation to see a pelvic floor physiotherapist, whatever the week. Without symptoms, the guide suggests gentle activity only in the early weeks, a gentle start up to about 12 weeks, building up to about 20 weeks, and a gradual full return after that, with caesarean recovery shifted later than vaginal recovery in the early stages.
+            </p>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Worked example: a mother 8 weeks after a vaginal birth who reports frequent leaking or heaviness receives &apos;Not yet ready&apos;, even though 8 weeks might otherwise suggest a gentle start, because symptoms override the timeline.
+            </p>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Limits: the tool cannot examine your wound, pelvic floor, abdominal separation, bleeding, pain, blood pressure or mental health, and it does not replace your postnatal check. Stop and seek professional advice for pain, bleeding, heaviness, leaking that worsens with exercise, or feeling unwell. Return to running and high-impact exercise needs individual assessment, not a week number.
+            </p>
+            <p className="text-sm text-[#3D2C2C]/70 pt-2">
+              Published by the NurtureCalc Editorial Team. Last reviewed: 25 December 2026. This page is general educational information, not medical advice, and is not reviewed by a clinician. See our <Link href="/medical-disclaimer/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Medical Disclaimer</Link>.
+            </p>
+          </section>
+
           <section className="max-w-3xl space-y-4 pb-12">
             <h2 className="text-2xl font-serif text-[#3D2C2C]">Frequently asked questions</h2>
             <div className="space-y-3">

@@ -128,6 +128,19 @@ export default function SafeWeightLossContent() {
           </p>
         </section>
 
+        <section className="space-y-4">
+          <h2 className="text-2xl font-serif text-[#3D2C2C]">Why This Is a Guide, Not a Calculator</h2>
+          <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+            NurtureCalc previously labelled this page as a calculator. We retired the personalised rate calculation because a safe rate depends on feeding method, recovery, sleep, mental health and medical history, and our content is not reviewed by a clinician. Publishing a precise personal number without that review would imply more certainty than we have. This guide therefore gives general orientation only, and the breastfeeding calorie estimator remains available for energy-needs estimates.
+          </p>
+          <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+            Limits: gradual change is the goal; rapid loss, severe restriction, dizziness, hair loss, supply drop or low mood are reasons to stop and seek professional advice. Anyone with a history of eating disorders, diabetes, thyroid conditions or postpartum complications should get individual advice before changing intake or activity.
+          </p>
+          <p className="text-sm text-[#3D2C2C]/70 pt-2">
+            Published by the NurtureCalc Editorial Team. Last reviewed: 25 December 2026. This page is general educational information, not medical advice, and is not reviewed by a clinician. See our <Link href="/medical-disclaimer/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Medical Disclaimer</Link>.
+          </p>
+        </section>
+
         <section className="space-y-4 pb-12">
           <h2 className="text-2xl font-serif text-[#3D2C2C]">Frequently asked questions</h2>
           <div className="space-y-3">

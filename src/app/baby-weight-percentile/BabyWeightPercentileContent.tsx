@@ -336,6 +336,19 @@ export default function BabyWeightPercentileContent() {
           </div>
         </section>
 
+        <section className="mt-16 max-w-3xl space-y-4">
+          <h2 className="text-2xl font-serif text-[#3D2C2C]">Worked Example and Limits</h2>
+          <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+            Worked example: a girl aged 12 weeks and 0 days weighing 5.8 kg is at about the 56.1 percentile (z-score 0.15) on WHO weight-for-age standards. That means about 56 of 100 girls of the same age in the WHO reference population weigh less, and about 44 weigh more. It does not mean she is &apos;56 percent healthy&apos; &mdash; there is no ideal percentile.
+          </p>
+          <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+            How to read the result: a single percentile matters less than the pattern over time, together with feeding, length, development and how your baby seems. Babies commonly move within a band of percentiles; crossing lines repeatedly, poor feeding, or weight loss should be discussed with your midwife, health visitor or paediatrician.
+          </p>
+          <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+            Limits: this calculator covers weight-for-age from birth to 52 completed weeks for boys and girls, using WHO LMS reference data. It does not adjust for prematurity &mdash; premature babies need corrected age and professional growth monitoring &mdash; and it does not assess length, head circumference, body composition or health. Results outside the numerical reporting range are shown without a precise percentile, because small measurement differences matter greatly at the extremes. Weighing conditions (clothing, scales, timing) can shift a result.
+          </p>
+        </section>
+
         <section className="max-w-3xl space-y-4 pb-12">
           <h2 className="text-2xl font-serif text-[#3D2C2C]">Frequently asked questions</h2>
           <div className="space-y-3">
@@ -348,7 +361,30 @@ export default function BabyWeightPercentileContent() {
                 Any percentile from the 3rd to the 97th can be healthy for an individual baby. There is no single ideal percentile. What matters most is that your baby follows a consistent curve over time and is feeding well.
               </div>
             </details>
+
+            <details className="bg-[#F9E4E8]/50 rounded-2xl overflow-hidden group">
+              <summary className="cursor-pointer px-6 py-4 font-serif text-[#3D2C2C] text-lg flex items-center justify-between select-none list-none [&::-webkit-details-marker]:hidden">
+                Does a low percentile mean my baby is underweight?
+                <span className="text-[#E8A0A8] ml-4 shrink-0 transition-transform duration-200 group-open:rotate-180">▾</span>
+              </summary>
+              <div className="px-6 pb-5 text-[#3D2C2C]/80 leading-relaxed">
+                Not by itself. A baby tracking steadily along a lower percentile, feeding well and developing as expected, may be growing normally for them. Concern rises when weight gain slows, stops or reverses, or feeding is difficult &mdash; discuss the chart, not just one number, with a professional.
+              </div>
+            </details>
+
+            <details className="bg-[#F9E4E8]/50 rounded-2xl overflow-hidden group">
+              <summary className="cursor-pointer px-6 py-4 font-serif text-[#3D2C2C] text-lg flex items-center justify-between select-none list-none [&::-webkit-details-marker]:hidden">
+                How often should I weigh my baby?
+                <span className="text-[#E8A0A8] ml-4 shrink-0 transition-transform duration-200 group-open:rotate-180">▾</span>
+              </summary>
+              <div className="px-6 pb-5 text-[#3D2C2C]/80 leading-relaxed">
+                Follow your local child-health schedule rather than weighing daily. Frequent home weighing mostly measures feeding and clothing differences and can cause unnecessary worry. If you are concerned about growth, ask for a professional weigh-in and chart review.
+              </div>
+            </details>
           </div>
+          <p className="text-sm text-[#3D2C2C]/70 pt-4">
+            Published by the NurtureCalc Editorial Team. Last reviewed: 25 December 2026. This page is general educational information, not medical advice, and is not reviewed by a clinician. See our <Link href="/medical-disclaimer/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Medical Disclaimer</Link>.
+          </p>
         </section>
       </main>
 

@@ -295,6 +295,22 @@ export default function PelvicFloorRecoveryContent() {
             </ul>
           </section>
 
+          <section className="max-w-3xl space-y-4">
+            <h2 className="text-2xl font-serif text-[#3D2C2C]">How This Estimator Works, and Its Limits</h2>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Method: this estimator adds up your answers to four symptom questions into a simple score and groups the score into four stages: Early Recovery, Progressing, Good Progress and Strong Recovery. Lower scores, meaning more symptoms, point to professional assessment; higher scores suggest fewer reported symptoms. It is a symptom checklist, not a validated clinical questionnaire and not a diagnosis.
+            </p>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Worked example: a mother who reports some leaking and heaviness but improving control typically lands in &apos;Progressing&apos; &mdash; making progress, still vulnerable, and advised to consider a physiotherapist check-up rather than progressing load quickly.
+            </p>
+            <p className="text-[#3D2C2C]/80 leading-relaxed text-lg">
+              Limits: the estimator cannot tell whether pelvic floor muscles are weak, tight, uncoordinated or injured, and Kegels are not right for every presentation. Persistent leaking, heaviness, pain, prolapse symptoms or difficulty emptying bladder or bowel need in-person assessment by a pelvic floor physiotherapist or doctor.
+            </p>
+            <p className="text-sm text-[#3D2C2C]/70 pt-2">
+              Published by the NurtureCalc Editorial Team. Last reviewed: 25 December 2026. This page is general educational information, not medical advice, and is not reviewed by a clinician. See our <Link href="/medical-disclaimer/" className="text-[#E8A0A8] underline underline-offset-2 hover:text-[#D58A92] transition-colors">Medical Disclaimer</Link>.
+            </p>
+          </section>
+
           {/* Section 6 - FAQ accordion */}
           <section className="max-w-3xl space-y-4 pb-12">
             <h2 className="text-2xl font-serif text-[#3D2C2C]">Frequently asked questions</h2>
