@@ -21,6 +21,8 @@ export default function Footer() {
           <nav className="flex flex-wrap justify-center gap-8 md:gap-12">
             {[
               { label: "Privacy Policy", href: "/privacy-policy" },
+              { label: "Terms of Use", href: "/terms-of-use/" },
+              { label: "Medical Disclaimer", href: "/medical-disclaimer/" },
               { label: "Affiliate Disclosure", href: "/affiliate-disclosure" },
               { label: "Editorial Standards", href: "/editorial-standards" },
               { label: "About", href: "/about" },

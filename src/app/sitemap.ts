@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/editorial-standards',
     '/affiliate-disclosure',
     '/privacy-policy',
+    '/terms-of-use',
+    '/medical-disclaimer',
     '/author/nurturecalc-team',
     '/blog',
     '/guides',
