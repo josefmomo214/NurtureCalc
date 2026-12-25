@@ -344,7 +344,7 @@ export default function BreastfeedingCaloriesContent() {
 
           <section className="max-w-3xl bg-[#F9E4E8] rounded-2xl p-6 space-y-3">
             <span className="font-label text-xs font-bold text-[#E8A0A8] uppercase tracking-widest">Free Printable Guide</span>
-            <h3 className="text-2xl font-serif text-[#3D2C2C]">The Breastfeeding Weight Loss Truth</h3>
+            <h3 className="text-2xl font-serif text-[#3D2C2C]">Breastfeeding and Gradual Postpartum Weight Loss</h3>
             <p className="text-[#3D2C2C]/80 leading-relaxed">
               Get the 4-page printable guide — the safe weight loss rate by stage, real breastfeeding calorie needs, and the signs you&apos;re eating enough, all in one place.
             </p>
