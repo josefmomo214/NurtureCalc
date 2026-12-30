@@ -20,7 +20,6 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
-import CookieBanner from "@/components/CookieBanner";
 import ClientProviders from "@/components/ClientProviders";
 
 export const metadata: Metadata = {
@@ -66,6 +65,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning={true}>
       <head>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3710437974251848" crossOrigin="anonymous"></script>
       </head>
       <body
         className={`${notoSerif.variable} ${beVietnamPro.variable} ${plusJakartaSans.variable} min-h-full flex flex-col antialiased`}
@@ -73,7 +73,6 @@ export default function RootLayout({
       >
         <ClientProviders>
           {children}
-          <CookieBanner />
         </ClientProviders>
       </body>
     </html>
